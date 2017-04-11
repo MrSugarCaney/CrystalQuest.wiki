@@ -7,7 +7,7 @@
 * `~` Tweak
 * `-` Removed Feature
 
-## `awaiting approval` Version 1.3
+## Version 1.3
 * `i` Updated to support Minecraft 1.11.2.
 * `i` Java 8 is required for servers.
 * `+` Added support for 1.9/1.10/1.11 item names.
