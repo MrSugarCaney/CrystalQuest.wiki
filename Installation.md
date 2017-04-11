@@ -1,7 +1,7 @@
 ***
-**[<- The Game](https://github.com/MrSugarCaney/CrystalQuest/wiki/The-Game) |
-[Table of Contents](https://github.com/MrSugarCaney/CrystalQuest/wiki/CrystalQuest-Wiki) |
-[Configuration and Classes ->](https://github.com/MrSugarCaney/CrystalQuest/wiki/Configuration-and-Classes)**
+**[<- The Game](https://github.com/SugarCaney/CrystalQuest/wiki/The-Game) |
+[Table of Contents](https://github.com/SugarCaney/CrystalQuest/wiki/CrystalQuest-Wiki) |
+[Configuration and Classes ->](https://github.com/SugarCaney/CrystalQuest/wiki/Configuration-and-Classes)**
 ***
 
 1. Download the latest version of CrystalQuest from the BukkitDev, you should get a `.jar` file.
