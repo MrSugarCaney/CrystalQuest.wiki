@@ -5,7 +5,7 @@ Here you can find downloads for my developments builds. These builds are yet not
 
 Please note that when you have development builds running, the server will say that there is an update avaiable. This is only because you run a dev-build. So please check the main plage regularly to know if there is an official release available.
 
-* **<font color='green'>`#45` CrystalQuest Version 1.3 Release Download [Here]() _11-04-2017_</font>**
+* **<font color='green'>`#45` CrystalQuest Version 1.3 Release Download [Here](https://dev.bukkit.org/projects/crystalquest/files/2405738/download) _11-04-2017_</font>**
 * **`#44` CrystalQuest Version 1.2 Release Download [Here](http://dev.bukkit.org/media/files/875/188/CrystalQuest.jar) _19-04-2015_**
 * **`#43` CrystalQuest Version 1.1 Release Download [Here](http://dev.bukkit.org/media/files/874/353/CrystalQuest.jar) _13-04-2015_**
 * **`#42` CrystalQuest Version 1.0 Release Download [Here](http://dev.bukkit.org/media/files/873/843/CrystalQuest.jar) _09-04-2015_**
