@@ -98,7 +98,7 @@ To get Leather Armour dyed in the colour of the player's team you use the follow
 #### Custom item names
 If you want to give an item a custom display name (colour supported), you suffix the itemname by `;Display Name Text`. A bone called "club" will be gained by using `- bone;&6Club,1,0,sharpness,2,knockback,3`.
 
-### #Wands
+#### Wands
 If you want to bring in some magic, you can use special wands to enlarge people's powers. All wands can be used by right-clicking and will recharge +/- every 12 seconds. To add a wand to a class simply use `wand_<wandtype>` as the itemname (do NOT give them a custom display name. This can be accessed using the lang.yml).
 
 ##### Fire Wand
