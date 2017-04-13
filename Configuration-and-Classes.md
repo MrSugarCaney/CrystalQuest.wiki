@@ -58,7 +58,7 @@ To make a new kit, you have to make a new section under the `kit` node. The sect
 * `arenas` (StringList) _Optional, remove when not wanted_ A list of all arenas (names) the class will be avaiable in. If you delete this node, the class will be avaiable in all arenas. If you want to exclude a class from an arena you use the `-` prefix (f.e. `-Park`).
 * `items` (string-list) A list of all items of the class. Armour will be auto-equipped. (see the item-handling section down below)
 
-###  Abilities
+### Abilities
 You can give certain classes certain abilities. To give a class abilities, make a StringList under the keyword `ability`. Every ability listed in that list will be given to a player when he/she chooses the class. The possible keywords are:
 
 * `doublejump_boost` Let the player have a slightly higher double jump.
@@ -92,36 +92,36 @@ Please mind that armour will automaticly be equipped.
 * `<itemname>,<amount>,<datavalue>,<enchantment>,<level>` This will add an enchantment to the item.
 * `<itemname>,<amount>,<datavalue>,<enchantment1>,<level1>,<enchantment2>,<level2> etc.` This will add multiple enchantments (up to 5) to the item.
 
-### #Team Armour
+#### Team Armour
 To get Leather Armour dyed in the colour of the player's team you use the following item-names: `team_helmet`, `team_chestplate`, `team_leggings` and `team_boots`. For example if a player is in team Red (4) and chose a kit where `team_chestplate` is mentioned, he/she will get a Red Leather Chestplate. Of course you can also add enchantments to the team-armour. If you do, make sure you won't forget the amount and datavalue.
 
-### #Custom item names
+#### Custom item names
 If you want to give an item a custom display name (colour supported), you suffix the itemname by `;Display Name Text`. A bone called "club" will be gained by using `- bone;&6Club,1,0,sharpness,2,knockback,3`.
 
 ### #Wands
 If you want to bring in some magic, you can use special wands to enlarge people's powers. All wands can be used by right-clicking and will recharge +/- every 12 seconds. To add a wand to a class simply use `wand_<wandtype>` as the itemname (do NOT give them a custom display name. This can be accessed using the lang.yml).
 
-### ##Fire Wand
+##### Fire Wand
 * Itemname: `wand_fire`
 * Item: Golden Hoe
 * Use: The firewand will set all players in a radius of 6 on fire and will shoot a fireball.
 
-### ##Ender Wand
+##### Ender Wand
 * Itemname: `wand_ender`
 * Item: Stone Hoe
 * Use: The enderwand will teleport you to a certain location withing a range of 40 meter.
 
-### ##Healing Wand
+##### Healing Wand
 * Itemname: `wand_healing`
 * Item: Wooden Hoe
 * Use: The healingwand will heal all players in your team by 4 hearts.
 
-### ##Ice Wand
+##### Ice Wand
 * Itemname: `wand_ice`
 * Item: Diamond Hoe
 * Use: The icewand will freeze (slowness) all players within a radius of 10 for 7,5 second.
 
-### ##Wither Wand
+##### Wither Wand
 * Itemname: `wand_wither`
 * Item: Stone Axe
 * Use: The witherwand will shoot out a wither skull (is able to break crystals for points!) and will wither all players within a range of 5 blocks.
