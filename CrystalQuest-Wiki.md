@@ -22,7 +22,7 @@ Get it here: https://dev.bukkit.org/projects/crystalquest/files/2405738
 Do you want to help me testing my latest dev builds? Go to the downloadpage [here](https://github.com/SugarCaney/CrystalQuest/wiki/Downloads) then. You can see what changed just at the [Changelog](https://github.com/SugarCaney/CrystalQuest/wiki/Changelog)-page. There you have to look at the version with the "(Not out yet!)". Using these downloads require active bug reporting, sharing ideas and just giving my helpful feedback. Thank you!
 
 ### A little about me
-Hello folks! I'm SugarCaney, a 19 years old computer scientist settled in The Netherlands.
+Hello folks! I'm SugarCaney, a 20 years old computer scientist settled in The Netherlands.
 My ultimate goal: Make as many people smile in the whole world, and I hope this project will contribute to it :)
 I also run a [YouTube channel](http://youtube.com/c/SugarCaney), so check it out if you are interested!
 
