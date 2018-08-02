@@ -15,8 +15,8 @@ Welcome to the CrystalQuest Wiki. Here you will find all information needed to s
 * [Changelog](https://github.com/SugarCaney/CrystalQuest/wiki/Changelog)
 * [Maps](https://github.com/SugarCaney/CrystalQuest/wiki/Maps)
 
-### Latest version: 1.3 (awaiting approval)
-Get it here: http://dev.bukkit.org/bukkit-plugins/crystalquest
+### Latest version: 1.3
+Get it here: https://dev.bukkit.org/projects/crystalquest/files/2405738
 
 ### Help testing (Dev-Builds)
 Do you want to help me testing my latest dev builds? Go to the downloadpage [here](https://github.com/SugarCaney/CrystalQuest/wiki/Downloads) then. You can see what changed just at the [Changelog](https://github.com/SugarCaney/CrystalQuest/wiki/Changelog)-page. There you have to look at the version with the "(Not out yet!)". Using these downloads require active bug reporting, sharing ideas and just giving my helpful feedback. Thank you!
