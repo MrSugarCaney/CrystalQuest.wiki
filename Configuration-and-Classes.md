@@ -55,7 +55,7 @@ To make a new kit, you have to make a new section under the `kit` node. The sect
 * `lore` (String) Extra text that will show up. You can use colour codes. Use `%nl%` to go to a new line.
 * `ability` (StringList) See the section below.
 * `price` (int) The amount of crystals this class costs in the shop. Remove this or set it to -1 to not make the class buyable. If you make a class buyable, **do not give them the permission for the class** or the shop-perm will be overwritten.
-* `arenas` (StringList) _Optional, remove when not wanted_ A list of all arenas (names) the class will be avaiable in. If you delete this node, the class will be avaiable in all arenas. If you want to exclude a class from an arena you use the `-` prefix (f.e. `-Park`).
+* `arenas` (StringList) _Optional, remove when not wanted_ A list of all arenas (names) the class will be avaiable in. If you delete this node, the class will be avaiable in all arenas. If you want to exclude a class from an arena you use the `-` prefix (e.g. `-Park`).
 * `items` (string-list) A list of all items of the class. Armour will be auto-equipped. (see the item-handling section down below)
 
 ### Abilities
