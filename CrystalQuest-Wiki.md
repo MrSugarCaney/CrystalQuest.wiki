@@ -14,6 +14,7 @@ Welcome to the CrystalQuest Wiki. Here you will find all information needed to s
 * [API](https://github.com/SugarCaney/CrystalQuest/wiki/API)
 * [Changelog](https://github.com/SugarCaney/CrystalQuest/wiki/Changelog)
 * [Maps](https://github.com/SugarCaney/CrystalQuest/wiki/Maps)
+* [Downloads](https://github.com/SugarCaney/CrystalQuest/wiki/Downloads)
 
 ### Latest version: 1.3
 Get it here: https://dev.bukkit.org/projects/crystalquest/files/2405738
