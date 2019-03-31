@@ -5,28 +5,30 @@
 ***
 The CrystalQuest-matches contain different kinds of Power-ups to boost up the Gameplay. Items wil randomly spawn at the given points at a configurable rate (see Configuration-page). Down below you'll find an overview of the official items in the Game. More Items can be added using the CrystalQuestAPI.
 
-### Crystal Shard
+The technical name for the items that is used in the config.yml and used for giving items using `/cq item` is placed after the item name in the overview.
+
+### Crystal Shard `crystal-shard`
 * Icon: Emerald
 * Name-colour: Green
 * Default rarity: 1
 
 The Crystal Shard will count up 1 point to the player's team on pickup. Besides normal spawning, Creepers and Players drop Crystal Shards too. Creepers will drop 1 when dead and Players drop up to 6 Crystal Shards upon death.
 
-### Small Crystal
+### Small Crystal `small-crystal`
 * Icon: Diamond
 * Name-colour: Aqua
 * Default rarity: 1.5
 
 The Small Crystal will count up 2 points to the player's team on pickup.
 
-### Shiny Crystal
+### Shiny Crystal `shiny-crystal`
 * Icon: Enchanted Diamond
 * Name-colour: Aqua
 * Default rarity: 2.5
 
 The Shiny Crystal will count up 3 points to the player's team on pickup and is the most valuable crystal you can find as an item. It also got the same value as a normal Ender Crystal.
 
-### Grenade
+### Grenade `grenade`
 * Icon: Egg
 * Name-colour: Yellow
 * Default rarity: 1
@@ -34,14 +36,14 @@ The Shiny Crystal will count up 3 points to the player's team on pickup and is t
 The Grenade is a throwable item which explodes where it hits. The egg makes an explosion with a power of 3.
 Grenades will spawn in clusters of 1 to 3 pieces.
 
-### Health Potion
+### Health Potion `health`
 * Icon: Health Splash Potion
 * Name-colour: Light purple
 * Default rarity: 1
 
 The Health Potion will restore a few hearts when splashed.
 
-### Railgun
+### Railgun `railgun`
 * Icon: Iron Hoe
 * Name-colour: Gray
 * Default rarity: 1
@@ -49,7 +51,7 @@ The Health Potion will restore a few hearts when splashed.
 The Railgun shoots a projectile at an enourmous velocity that will kill all enemies in one hit. Make sure you aim it right though! The railgun makes a trail of firework particles in the colour of your team. Hit players will explode with a creeper-head of their team's colour whilst mobs just have a white head.
 Railguns spawn in clusters of 1 or 2 items.
 
-### Speed Potion
+### Speed Potion `speed`
 * Icon: Speed Potion
 * Name-colour: Aqua
 * Duration: 20 seconds
@@ -57,7 +59,7 @@ Railguns spawn in clusters of 1 or 2 items.
 
 The Speed Potion gives you a Speed II effect for 20 seconds.
 
-### Blooper
+### Blooper `blooper`
 * Icon: Ink Sac
 * Name-colour: Dark Gray
 * Duration: 6 seconds
@@ -65,21 +67,21 @@ The Speed Potion gives you a Speed II effect for 20 seconds.
 
 The Blooper will blind all Players from a random other team for 6 seconds. A 2nd effect (Speed) will prevent people from slowing down, however sprinting is not possible.
 
-### Golden Apple
+### Golden Apple `apple`
 * Icon: Golden Apple
 * Name-colour: Gold
 * Default rarity: 1
 
 Just like the vanilla golden apple, it will give you Regeneration 2 for 5 seconds and Absorption 1 for 2 minutes.
 
-### Fire Flower
+### Fire Flower `flower`
 * Icon: Poppy
 * Name-colour: Red and Gold
 * Default rarity: 1
 
 The Fire Flower will fire fireballs if you use them and will set the target on fire. Fire Flowers will spawn in clusters of 1 to 3 pieces.
 
-### Strength Potion
+### Strength Potion `strength`
 * Icon: Strength Potion
 * Name-colour: Dark Red
 * Duration: 10 seconds
@@ -87,7 +89,7 @@ The Fire Flower will fire fireballs if you use them and will set the target on f
 
 The Strength Potion will give you a short power boost (Strength 1) for **melee** damage. Use it wisely.
 
-### Shield
+### Shield `shield`
 * Icon: Chainmail Chestplate
 * Name-colour: Gray
 * Duration: 30 seconds
@@ -95,7 +97,7 @@ The Strength Potion will give you a short power boost (Strength 1) for **melee**
 
 The Shield gives you a Resistance 1 effect for 30 seconds.
 
-### Wither
+### Wither `wither`
 * Icon: Wither Skull
 * Name-colour: Dark Gray
 * Duration: 6 seconds
@@ -103,98 +105,98 @@ The Shield gives you a Resistance 1 effect for 30 seconds.
 
 The Wither will give all players of one random other team a Wither 2 effect lasting 6 seconds. This is just enough time to bring the other player's healthbar halfway down. This also make it impossible to jump and sprint.
 
-### Creeper Egg
+### Creeper Egg `creeper-egg`
 * Icon: Creeper Monster Egg
 * Name-colour: Dark Green
 * Default rarity: 1
 
 The Creeper Egg will spawn a Creeper instantly at a location you point towards. There is a 12,5% chance of spawning a charged Creeper.
 
-### Hammer
+### Hammer `hammer`
 * Icon: Enchanted Diamond Axe
 * Name-colour: Dark Purple
 * Default rarity: 1
 
 The Hammer is an item mainly used to knock a player out from the arena (on an island-type map). Therefore, Hammers have a Knockback 10 enchantment. They also have a Sharpness 3 enchantment which gives it some more power. The Hammer has only 1 durability.
 
-### Landmine
+### Landmine `landmine`
 * Icon: Stone Pressure Plate
 * Name-colour: Gold
 * Default rarity: 1
 
 The Landmine is an item that after use will place a landmine (stone pressure plate) after 2 seconds at the location you used it. If a player steps on the landmine, it will explode and kill the player instantly. The explosion will also damage other players a little if they're close enough. The landmine will disappear when it has exploded.
 
-### Wolfie ♥
+### Wolfie ♥ `wolf`
 * Icon: Bone
 * Name-colour: White and Red
 * Default rarity: 1
 
 When used it will give you a pet dog with Strength I and 20 health. It will also get one of the pre-programmed names and the collar will be in your team's colour.
 
-### Glue
+### Glue `glue`
 * Icon: Slimeball
 * Name-colour: Green
 * Default rarity: 2.5
 
 When used it will give a random team's players a slowness effect for 6 seconds. The effect completly disables the player's walking/sprinting abilities.
 
-### Lightning Bolt
+### Lightning Bolt `lightning-bolt`
 * Icon: Feather
 * Name-colour: Yellow
 * Default rarity: 2.5
 
 Strikes lightning at all players of a random team. The lightning will give all players a Nausea effect for 12 seconds.
 
-### Anvil
+### Anvil `anvil`
 * Icon: Anvil
 * Name-colour: Gray
 * Default rarity: 1
 
 Will spawn a lot of anvils randomly above your head in a certain radius.
 
-### TNT
+### TNT `tnt`
 * Icon: TNT
 * Name-colour: Gold
 * Default rarity: 1
 
 Behaves like normal (kit-)TNT. Will explode in 2 seconds after you right clicked it.
 
-### Telepearl
+### Telepearl `telepearl`
 * Icon: Ender Pearl
 * Name-colour: Dark purple & Blue
 * Default rarity: 1
 
 Teleports you (only within) an arena.
 
-### Blood Bunny
+### Blood Bunny `bunny`
 * Icon: Carrot
 * Name-colour: Dark red & White
 * Default rarity: 2
 
 Spawns a buffed Killer Rabbit on a random opponent.
 
-### Bomb
+### Bomb `bomb`
 * Icon: Splash potion of harming
 * Name-colour: Dark red
 * Default rarity: 1
 
 A splash potion that will insta-kill enemies.
 
-### Curse
+### Curse `curse`
 * Icon: Skeleton skull
 * Name-colour: Yellow with a Dark purple capital C.
 * Default rarity: 2.5
 
 Curses all members of a randomly chosen team (not your own team) for 8-13 seconds. When someone is cursed, the following will happen: Random change of POV AND/OR Random jump OR Random Explosion OR Randomly being set on fire OR Random movement.
 
-### Poison Dart
+### Poison Dart `poison-dart`
 * Icon: Sugar Cane
 * Name-colour: Dark green and light green
 * Default rarity: 1
 
 Instantly shoots a poisonous arrow. Has a lower velocity than a normal arrow and will poison the target with Poison II which lasts until they die.
 
-### Force Field
+### Force Field `force-field`
 * Icon: Glass block
 * Name-colour: Purple and aqua
 * Default rarity: 1
@@ -202,7 +204,7 @@ Instantly shoots a poisonous arrow. Has a lower velocity than a normal arrow and
 Launches all living entities away from the users. The farther away the entity is, the lesser the impact. Also
  damages nearby players based on how close they are. Only affects entities within 15 blocks range.
 
-### Sugar
+### Sugar `sugar`
 * Icon: Sugar
 * Name-colour: White
 * Duration: 7 seconds
@@ -210,14 +212,14 @@ Launches all living entities away from the users. The farther away the entity is
 
 Gives a short sugar rush for 7 seconds giving the player a Speed VI and Jump Boost IV effect.
 
-### Smart-Bomb
+### Smart-Bomb `smart-bomb`
 * Icon: Clay ball
 * Name-colour: Light Grey and Red
 * Default rarity: 1
 
-Summons a bomb (silverfish) that will track the closes player of another team. The bomb has a Speed III effect and will explode with power 4 on impact.
+Summons a bomb (silverfish) that will track the closes player of another team. The bomb has a Speed III effect and will explode with power 4 on impact. This item is unaffected by explosive shop upgrades.
 
-### Totem of Undying
+### Totem of Undying `totem-of-undying`
 * Icon: Totem of Undying
 * Name-colour: Yellow and Gold
 * Default rarity: 4
