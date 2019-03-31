@@ -8,10 +8,12 @@
 * `-` Removed Feature
 
 ## Version 1.3.1
+* `i` Released on 2019-03-31.
 * `i` Updated to support Minecraft 1.12.2.
 * `i` Available via the [CrystalQuest-1.12.2](https://github.com/SugarCaney/CrystalQuest-1.12.2) fork.
 
 ## Version 1.3
+* `i` Released on 2017-04-11.
 * `i` Updated to support Minecraft 1.11.2.
 * `i` Java 8 is required for servers.
 * `+` Added support for 1.9/1.10/1.11 item names.
@@ -44,11 +46,13 @@
 * `~` Changed, added and removed some wolf names.
 
 ## Version 1.2
+* `i` Released on 2015-04-19.
 * `+` Added more wolf names.
 * `!` Fixed java.lang.NoSuchMethodError for Java 7 users (Curse Item).
 * `!` Fixed showing "Can't join arena"-message on signs.
 
 ## Version 1.1
+* `i` Released on 2015-04-13.
 * `+` Added more wolf names.
 * `+` Added Blood Bunny item.
 * `+` Added Bomb item.
@@ -61,6 +65,7 @@
 * `~` Changed util-sign layout.
 
 ## Version 1.0
+* `i` Released on 2015-04-09.
 * `+` Added more dog names.
 * `+` (API) Added PlayerEarnCrystalEvent.
 * `+` Added death messages for spectators.
@@ -77,6 +82,7 @@
 * `~` (API) ArenaManager.getArena's parameter Player replaced by UUID.
 
 ## Beta 0.5
+* `i` Released on 2014-04-09.
 * `+` Added option to customize the blood-particles.
 * `+` Added support for new 1.7-materials (packed ice, stained glass etc.).
 * `+` Added Telepearl Item.
@@ -96,6 +102,7 @@
 * `~` Beefed up water regen ability.
 
 ## Beta 0.4
+* `i` Released on 2014-01-19.
 * `+` Added special abilities for classes
 * `+` /cq check now aso checks if the arena is protected or not
 * `+` Added (vip) permission to double the crystals you get
@@ -132,6 +139,7 @@
 * `~` When there is only 1 team to start a game, the game won't start anymore
 
 ## Beta 0.3
+* `i` Released on 2013-12-27.
 * `+` Possibility to add team-specific crystals.
 * `+` Possibility to add team-specific spawns.
 * `+` Added 2 teams. You can now play with a max of 8 teams.
@@ -160,10 +168,13 @@
 * `-` Removed some unneeded stack traces.
 
 ## Beta 0.2.1
+* `i` Released on 2013-11-28.
 * `!` **Critical Fix:** Game crashes when the game ends. ([CQ-1](http://dev.bukkit.org/bukkit-plugins/crystalquest/tickets/1-failure-to-run-after-one-match/))
 * `~` Typos in update messages
 
 ## Beta 0.2
+* `i` Released on 2013-11-28.
+* `i` **Broken**, use 0.2.1 instead.
 * `+` Arena protection. Protect your arenas against creeper explosions, block breaking, placing by players and fire spread.
 * `+` Option to disable the even spread of players over the teams.
 * `+` Added team spawns.
@@ -183,6 +194,6 @@
 * `~` Mobs now don't drop their loot anymore when in a protected arena.
 
 ## Beta 0.1
-* `i` First (beta-)release of CrystalQuest
+* `i` First (beta-)release of CrystalQuest.
 
 ***
