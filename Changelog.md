@@ -180,7 +180,7 @@
 * `+` Added team spawns.
 * `+` TNT now auto-ignites on use.
 * `+` Added 'Glue'-item. Slows down players for 6 seconds.
-* `+` Added 'Lightning-Bold'-item. Srikes a lightning at one of the other teams and confuses them.
+* `+` Added 'Lightning-Bolt'-item. Srikes a lightning at one of the other teams and confuses them.
 * `+` Option for (per-arena) double jumps.
 * `+` Protected arenas now get the items/exp removed when reset.
 * `+` Added some names to the wolf-name-list.
