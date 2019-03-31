@@ -31,12 +31,10 @@ I also run a [YouTube channel](http://youtube.com/c/SugarCaney), so check it out
 
 ### All my work
 I did more than only creating CrystalQuest, check out my other projects I've been working on past couple of years:
-* `BUK` [CrystalQuest](http://dev.bukkit.org/bukkit-plugins/crystalquest) // A fast-paced PvP minigame where all's about bling.
-* `BUK` [DirtyArrows](http://dev.bukkit.org/bukkit-plugins/dirtyarrows) // Adds over 35 (new) bow-abilities. Get'm with ya Bastard!
-* `BUK` [FoodBalance](http://dev.bukkit.org/bukkit-plugins/foodbalance/) // Force people to eat healthy (varied).
-* `BUK` [SweetPvP](http://dev.bukkit.org/bukkit-plugins/sweetpvp/) // Simple PvP manager. Manage your PvP arenas easily in style.
-* `BUK` [SugCubeCommandPack](http://dev.bukkit.org/server-mods/sccp/) // My first (test) plugin. Just adds some simple commands.
-
-`BUK`=Bukkit
+* [CrystalQuest](http://dev.bukkit.org/bukkit-plugins/crystalquest) // A fast-paced PvP minigame where all's about bling.
+* [DirtyArrows](http://dev.bukkit.org/bukkit-plugins/dirtyarrows) // Adds over 35 (new) bow-abilities. Get'm with ya Bastard!
+* [FoodBalance](http://dev.bukkit.org/bukkit-plugins/foodbalance/) // Force people to eat healthy (varied).
+* [SweetPvP](http://dev.bukkit.org/bukkit-plugins/sweetpvp/) // Simple PvP manager. Manage your PvP arenas easily in style.
+* [SugCubeCommandPack](http://dev.bukkit.org/server-mods/sccp/) // My first (test) plugin. Just adds some simple commands.
 
 ***
