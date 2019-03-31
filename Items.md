@@ -7,6 +7,39 @@ The CrystalQuest-matches contain different kinds of Power-ups to boost up the Ga
 
 The technical name for the items that is used in the config.yml and used for giving items using `/cq item` is placed after the item name in the overview.
 
+## Table of contents
+* [Anvil](https://github.com/SugarCaney/CrystalQuest/wiki/Items#anvil-anvil)
+* [Blood Bunny](https://github.com/SugarCaney/CrystalQuest/wiki/Items#bloody-bunny-bunny)
+* [Blooper](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Bomb](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Creeper Egg](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Crystal Shard](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Curse](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Fire Flower](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Force Field](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Glue](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Golden Apple](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Grenade](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Hammer](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Health Potion](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Landmine](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Lightning Bolt](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Poison Dart](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Railgun](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Shield](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Shiny Crystal](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Small Crystal](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Smart-Bomb](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Speed Potion](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Strength Potion](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Sugar](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Telepearl](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [TNT](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Totem of Undying](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+* [Wither](https://github.com/SugarCaney/CrystalQuest/wiki/Items#)
+
+## Item Overview
+
 ### Crystal Shard `crystal-shard`
 * Icon: Emerald
 * Name-colour: Green
