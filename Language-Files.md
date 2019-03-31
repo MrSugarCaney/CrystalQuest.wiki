@@ -8,6 +8,6 @@ CrystalQuest does support language files. To install a language-file, select a f
 Do you want to help me translating the plugin? Just get working and send your result to mrsugarcaney@gmail.com or just via a PM on the Bukkit-Devs.
 
 ### Official CQ Language Files
-* English (default)](https://github.com/SugarCaney/CrystalQuest/blob/master/lang.yml) - CrystalQuest v1.3 - _SugarCaney_
+* [English (default)](https://github.com/SugarCaney/CrystalQuest/blob/master/lang.yml) - CrystalQuest v1.3 - _SugarCaney_
 
 ***
