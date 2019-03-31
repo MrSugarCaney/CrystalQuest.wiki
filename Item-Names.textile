@@ -1,6 +1,8 @@
 ***
 Here is a list of all item-names the plugin will accept. CTRL+F will help you looking for wat you're looking for.
 
+*Note: * From 1.13 onwards, the in-game names without `minecraft:` can be used. The item names below are still supported for legacy purposes.
+
 air
 stone
 grass
