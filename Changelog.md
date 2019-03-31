@@ -7,6 +7,10 @@
 * `~` Tweak
 * `-` Removed Feature
 
+## Version 1.3.1
+* `i` Updated to support Minecraft 1.12.2.
+* `i` Available via the [CrystalQuest-1.12.2](https://github.com/SugarCaney/CrystalQuest-1.12.2) fork.
+
 ## Version 1.3
 * `i` Updated to support Minecraft 1.11.2.
 * `i` Java 8 is required for servers.
