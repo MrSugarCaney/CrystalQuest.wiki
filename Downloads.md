@@ -5,7 +5,7 @@ Here you can find downloads for my developments builds. These builds are yet not
 
 Please note that when you have development builds running, the server will say that there is an update avaiable. This is only because you run a dev-build. So please check the main plage regularly to know if there is an official release available.
 
-* **<font color='green'>`#48` CrystalQuest Version 1.3.2 (MC 1.12) Release Download [Here](https://github.com/SugarCaney/CrystalQuest-1.12.2/releases/tag/v1.3.2) _31-03-2019_</font>**
+* **<font color='green'>`#48` CrystalQuest Version 1.3.2 (MC 1.12) Release Download [Here](https://github.com/SugarCaney/CrystalQuest-1.12.2/releases/tag/v1.3.2) _04-04-2019_</font>**
 * ~~<font color='green'>`#47` CrystalQuest Version 1.3.1 (MC 1.12) Release Download [Here](https://dev.bukkit.org/projects/crystalquest/files/2693701) _31-03-2019_</font>~~
 * `#46` CrystalQuest Development Build 46 (MC 1.13) Download [Here](https://github.com/SugarCaney/CrystalQuest/releases/tag/v1.4-dev46) _31-03-2019_
 * **<font color='green'>`#45` CrystalQuest Version 1.3 (MC 1.11) Release Download [Here](https://dev.bukkit.org/projects/crystalquest/files/2405738/download) _11-04-2017_</font>**
