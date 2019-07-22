@@ -115,18 +115,18 @@ You can give certain classes certain abilities. To give a class abilities, make 
 * `super_speed` Gives the player a permanent Speed II effect.
 * `strength` Gives the player a permanent Strength I effect.
 * `poison` Poisons hit targets for a few seconds.
-* `explosive_arrows` All fired arrows will create a small explosion when theey hit.
+* `explosive_arrows` All fired arrows will create a small explosion when they hit.
 * `resistance` Gives the player a permanent Resistance I effect.
 * `jump_boost` Gives the player a permanent Jump Boost II effect.
 * `health_boost` Gives the player 2 more hearts.
 * `last_revenge` When a player dies, a random team will be hit by lightning.
-* `less_death_crystals` Lowers the amount of crystals a player drops when he dies.
-* `return_arrow` When a player hit a target, he will get his arrow back.
+* `less_death_crystals` Lowers the amount of crystals a player drops when they die.
+* `return_arrow` When a player hit a target, they will get his arrow back.
 * `drain` Each hit will give the player +0.5 heart.
 * `slowness` Gives the player a permanent Slowness I effect.
 * `weakness` Gives the player a permanent Weakness I effect.
-* `water_healing` Lets the player heal when he is in the water.
-* `corroding` Damagess the player when he is in the water.
+* `water_healing` Lets the player heal when they are in the water.
+* `corroding` Damagess the player when they are in the water.
 * `magical_aura` Makes wands regenerate 2 times faster.
 * `power_loss` Makes wands regenerate 2 times slower.
 
@@ -141,7 +141,7 @@ The format is as following:
 * `<itemname>[;customname],[amount],[modifiers...]`
 
 With the following parameters:
-* `itemname` (required) The name of the item as you can find it in game, e.g. `redstone_block`.
+* `itemname` (required) The name of the item as you can find it in game, e.g. `redstone_block`. Legacy names (of older bukkit versions like MC 1.8) will, at least for now, still be parsed.
 * `customname` (optional) See [Custom item names](https://github.com/SugarCaney/CrystalQuest/wiki/Configuration-and-Classes#custom-item-names).
 * `amount` (optional) The amount of the item to give.
 * `modifiers` (optional) See below.
