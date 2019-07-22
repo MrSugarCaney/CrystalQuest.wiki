@@ -85,9 +85,9 @@ If you want to make a sign connecting to the CQ-lobby or to leave an arena. Make
 To make a sign to open the spectate-menu, you have to put down a sign with `[cq]` on the first line and `spectate` at line 3.
 
 ### Step 7: Protection and Double Jump
-Protecting your arena will prevent it from being griefed by others, to make it so that all entities will behave as normal (and will be removed at the end of the game) and to make sure spectators can't fly away. You use the `/cq protect <arena> [remove]` command when you have set position 1 and 2. You can use the `/cq wand` to set the positions or you can just use `/cq pos <1|2>` to set the position to your current location. If you want to remove the protection, you should include the 'remove'-keyword in the protect command.
+Protecting your arena will prevent it from being griefed by others, to make it so that all entities will behave as normal (and will be removed at the end of the game) and to make sure spectators can't fly away. You use the `/cq protect <arena> [remove]` command when you have set position 1 and 2. You can use the `/cq wand` to set the positions or you can just use `/cq pos <1|2>` to set the position to your current location. If you want to remove the protection, you should include the 'remove'-keyword in the protect command. Whenever a player gets outside of the protected area they will automatically be killed.
 
-Whenever a player gets outside of the protected area they will automatically be killed.
+It is advisable to protect a region that is slightly bigger than the arena itself. For example, the anvil item spawns anvils in a radius around the player. If the anvils lands outside of the protected region, they won't despawn.
 
 Initially, double jumps are disabled for the created arena. If you want to enable double-jumps, you use `/cq doublejump <arena>`. If double jumps were off, they should be turned on and vice versa.
 
