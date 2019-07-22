@@ -28,6 +28,7 @@ All commands have tab completion.
 * `/cq reload` reloads the config.yml. This will also reset all arenas on the server. (Admin)
 * `/cq hardreset` Can only be used in the console! This will wipe all data! (Console)
 * `/cq spectate <arena>` Set you in spectate-mode for an arena.
+* `/cq setcount <seconds>` Set the countdown of the current arena. (Staff+) _Since v1.4_
 
 #### Setup commands
 * `/cq setlobby` sets the main lobby to your current location. (Admin)
@@ -64,6 +65,7 @@ If you want to be a little **more specific** with your staff-permissions, you ca
 * `crystalquest.kick` Access to the `/cq kick` command.
 * `crystalquest.tp` Access to the `/cq tp` command.
 * `crystalquest.bypasscommandblock` Player can use commands when in-game.
+* `crystalquest.setcount` Access to the `/cq setcount` command.
 
 To give people permissions for special **kits** and certain **arenas**, you have to use the following nodes:
 * `crystalquest.arena.<arena>` Give a player permission to join an arena. You can either use the arena-name (CAsE sEnSITiVe) or the arena-id
