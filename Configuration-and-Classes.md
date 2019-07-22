@@ -9,6 +9,7 @@ Open the `config.yml` with your favourite text editor and start hacking onto it!
 
 ### Contents
 * [Updates](https://github.com/SugarCaney/CrystalQuest/wiki/Configuration-and-Classes#updates)
+* [MySQL](https://github.com/SugarCaney/CrystalQuest/wiki/Configuration-and-Classes#mysql)
 * [Arena](https://github.com/SugarCaney/CrystalQuest/wiki/Configuration-and-Classes#arena)
 * [Wand](https://github.com/SugarCaney/CrystalQuest/wiki/Configuration-and-Classes#wand)
 * [Shop](https://github.com/SugarCaney/CrystalQuest/wiki/Configuration-and-Classes#shop)
@@ -22,18 +23,29 @@ Open the `config.yml` with your favourite text editor and start hacking onto it!
 * `check-for-update` (boolean) Enables/Disables checking for updates. Default `true`.
 * `show-admin` (boolean) Enables/Disables an update message that shows up by admins if there is one avaiable. Default `true`.
 
+### MySQL
+Enabling this will allow the plugin to store the balance, bought classes and bought upgrades in a database. When the database is not used, the data.yml will be used to store this data. _Only available in CrystalQuest v1.4 and newer._
+
+* `enabled` (boolean) Whether to use a MySQL database to store shop info. Default `false`.
+* `username` (string) The username of the account that has access to the database.
+* `password` (string) The password of the account that has access to the database.
+* `database` (string) The name of the database.
+* `host` (string) The hostname of the database without port number.
+* `port` (int) The port number of the database. Default `3306`.
+* `table-prefix` (string) What to prepend to each table name used by the plugin. Default `cq_`.
+
 ### Arena
 * `countdown` (integer) The time you have to wait before the game starts in seconds. Default `30`.
 * `game-length` (integer) The time a game will last in seconds. Default `600`.
 * `after-count` (integer) The time in seconds the game will wait before resetting the arena after the game has ended. Default `15`.
 * `crystal-spawn-chance` (integer) A crystal will approximately spawn on a spawnpoint every X seconds. Default: `18`.
 * `item-spawn-chance` (integer) An item will approximately spawn on a spawnpoint every X seconds. Default `120`.
-* `team-colour-prefix` (boolean) Enable/Disable the use of coloured chat messages in-game (team-colour).
-* `force-even-teams` (boolean) If true, the game forces players to make even teams.
-* `banned-items` (StringList) Exact names of items you don't want to have spawned.
-* `blood` (boolean) True if you want to enable blood. False if you want to disable blood. (in-game)
-* `blood-material` (String) The material name of which the blood particles are from.
+* `team-colour-prefix` (boolean) Enable/Disable the use of coloured chat messages in-game (team-colour). Default `true`.
+* `force-even-teams` (boolean) If true, the game forces players to make even teams. Default `true`.
+* `blood` (boolean) True if you want to enable blood. False if you want to disable blood. Default `true`.
+* `blood-material` (string) The material name of which the blood particles are from.
 * `chat-silence` (boolean) Whether the chat should be silenced or not (default false).
+* `banned-items` (string list) Exact names of items you don't want to have spawned. Default none.
 
 ### Wand
 * `regen-fire` (int) Time in seconds it takes to fully recharge a firewand.
@@ -43,23 +55,60 @@ Open the `config.yml` with your favourite text editor and start hacking onto it!
 * `regen-wither` (int) Time in seconds it takes to fully recharge a witherwand.
 
 ### Shop
-* `start-price` (int) The price the first upgrade costs.
-* `multiplier` (double) How much the price increases each level (exponential).
-* `crystal-multiplier` (int) Double, triple the crystals if you like. Suitable for special events.
-* `crystal-message` (String) The message that shows up when someone receives crystals. Leave blank if you do not want to have a message. %teamcoulor% = teamcolour. %amount% = received amount. 
+* `start-price` (int) The price the first upgrade costs. Default `250`.
+* `multiplier` (double) How much the price increases each level (exponential). Default `1.75`.
+* `crystal-multiplier` (int) Double, triple the crystals if you like. Suitable for special events. Default `1`.
+* `crystal-message` (string) The message that shows up when someone receives crystals. Leave blank if you do not want to have a message. %teamcoulor% = teamcolour. %amount% = received amount. Default `%teamcolour%+%amount% Crystal(s)`.
+
+### Rarity
+Contains per item the rarity of that item. A lower number means that the item occurs more often, a higher number means the item occurs less often. All values have their inverses added up. The chance of an item spawning is the inverse rarity value of the item divided by the total amount. The values are mapped by their item ids. _Only available in CrystalQuest v1.4 and newer._
+
+Roughly: `1` is common, `2.5` is rare, `4` is extremely rare.
+
+Defaults:
+* `crystal-shard`: 1
+* `small-crystal`: 1.5
+* `shiny-crystal`: 2.5
+* `lightning-bolt`: 2.5
+* `glue`: 2.5
+* `landmine`: 1
+* `wolf`: 1
+* `creeper-egg`: 1
+* `hammer`: 1
+* `wither`: 2.5
+* `shield`: 1
+* `strength`: 1
+* `flower`: 1
+* `apple`: 1
+* `railgun`: 1.5
+* `blooper`: 2.5
+* `speed`: 1
+* `health`: 1
+* `grenade`: 1
+* `anvil`: 1
+* `tnt`: 1
+* `telepearl`: 1
+* `bunny`: 2
+* `bomb`: 1
+* `curse`: 2.5
+* `poison-dart`: 1
+* `force-field`: 1
+* `sugar`: 1
+* `smart-bomb`: 1
+* `totem-of-undying`: 4
 
 ### Kit
 To make a new kit, you have to make a new section under the `kit` node. The section's name will be called 'technical name' on this wiki. It will be used to define the permissions. Under the technical name's section you can define several properties of the kit.
-* `name` (String) The name that'll show up in the class-menu.Make sure to put single quoutes around the String if you use colours.
-* `icon` (String) The name of the item (see the item-handling section down below).
-* `lore` (String) Extra text that will show up. You can use colour codes. Use `%nl%` to go to a new line.
-* `ability` (StringList) See the section below.
+* `name` (string) The name that'll show up in the class-menu.Make sure to put single quoutes around the String if you use colours.
+* `icon` (string) The name of the item (see the item-handling section down below).
+* `lore` (string) Extra text that will show up. You can use colour codes. Use `%nl%` to go to a new line.
+* `ability` (string list) See the section below.
 * `price` (int) The amount of crystals this class costs in the shop. Remove this or set it to -1 to not make the class buyable. If you make a class buyable, **do not give them the permission for the class** or the shop-perm will be overwritten.
-* `arenas` (StringList) _Optional, remove when not wanted_ A list of all arenas (names) the class will be avaiable in. If you delete this node, the class will be avaiable in all arenas. If you want to exclude a class from an arena you use the `-` prefix (e.g. `-Park`).
-* `items` (string-list) A list of all items of the class. Armour will be auto-equipped. (see the item-handling section down below)
+* `arenas` (string list) _Optional, remove when not wanted_ A list of all arenas (names) the class will be avaiable in. If you delete this node, the class will be avaiable in all arenas. If you want to exclude a class from an arena you use the `-` prefix (e.g. `-Park`).
+* `items` (string list) A list of all items of the class. Armour will be auto-equipped. (see the item-handling section down below)
 
 ### Abilities
-You can give certain classes certain abilities. To give a class abilities, make a StringList under the keyword `ability`. Every ability listed in that list will be given to a player when he/she chooses the class. The possible keywords are:
+You can give certain classes certain abilities. To give a class abilities, make a string list under the keyword `ability`. Every ability listed in that list will be given to a player when they choose the class. The possible keywords are:
 
 * `doublejump_boost` Let the player have a slightly higher double jump.
 * `agility` Gives the player a permanent Speed I effect.
@@ -84,6 +133,33 @@ You can give certain classes certain abilities. To give a class abilities, make 
 Abilities are not required.
 
 ### Item Handling
+
+#### Format v1.4 and later
+The item config format has been changed since v1.4. Are you using an earlier version (v1.3/MC 1.12)? Check the section below for the old format. When there are problems parsing, warning messages will be print to the console.
+
+The format is as following:
+* `<itemname>[;customname],[amount],[modifiers...]`
+
+With the following parameters:
+* `itemname` (required) The name of the item as you can find it in game, e.g. `redstone_block`.
+* `customname` (optional) See [Custom item names](https://github.com/SugarCaney/CrystalQuest/wiki/Configuration-and-Classes#custom-item-names).
+* `amount` (optional) The amount of the item to give.
+* `modifiers` (optional) See below.
+
+All parameters except the item name are optional. Please note that when you want to add modifiers, you _have_ to add an amount, i.e. `shield,1,[d 317]` is valid while `shield,[d 317]` is not.
+
+##### Modifiers
+Modifiers contain extra meta data for the added items. There are currently 3 types: `e` for enchantments, `p` for potion effects, and `d` for durability. They have the following format: `[e|p|d data..]`.
+
+* _Enchantments_ can be added by enumerating pairs of enchantment names and levels all separated by `;`. Examples: 
+  * `team_boots,1,[e unbreaking;10]`
+  * `bow,1,[e power;1;punch;1;infinity;1;sharpness;1]`.
+* _Potion effects_ can be added by joining the effect name, level number, and duration number (in ticks) similarly to enchantments. Example:
+  * `potion,1,[p speed;1;600;jump_boost;4;600]`
+* _Durabilty_ can be changed by simply entering the _damage_ amount applied to the item. Example:
+  * `shield,1,[d 317]` for a worn shield.
+
+#### Format v1.3 and earlier
 The plugin can handle different kinds of lengths of formats. `<itemname>` should be replaced with the itemname you want to have (a list can be found [here](https://github.com/SugarCaney/CrystalQuest/wiki/Item-Names)) and `<enchantment>` should be replaced with the actual enchantment-name without spaces and capitals.
 Please mind that armour will automaticly be equipped.
 * `<itemname>` This stands for 1 piece of the given item.
@@ -96,7 +172,7 @@ Please mind that armour will automaticly be equipped.
 To get Leather Armour dyed in the colour of the player's team you use the following item-names: `team_helmet`, `team_chestplate`, `team_leggings` and `team_boots`. For example if a player is in team Red (4) and chose a kit where `team_chestplate` is mentioned, he/she will get a Red Leather Chestplate. Of course you can also add enchantments to the team-armour. If you do, make sure you won't forget the amount and datavalue.
 
 #### Custom item names
-If you want to give an item a custom display name (colour supported), you suffix the itemname by `;Display Name Text`. A bone called "club" will be gained by using `- bone;&6Club,1,0,sharpness,2,knockback,3`.
+If you want to give an item a custom display name (colour supported), you suffix the itemname by `;Display Name Text`. A bone called "club" will be gained by using `- bone;&6Club,1,[e sharpness;2]` in v1.4 or `- bone;&6Club,1,0,sharpness,2,knockback,3` in earlier versions.
 
 #### Wands
 If you want to bring in some magic, you can use special wands to enlarge people's powers. All wands can be used by right-clicking and will recharge +/- every 12 seconds. To add a wand to a class simply use `wand_<wandtype>` as the itemname (do NOT give them a custom display name. This can be accessed using the lang.yml).
@@ -104,27 +180,27 @@ If you want to bring in some magic, you can use special wands to enlarge people'
 ##### Fire Wand
 * Itemname: `wand_fire`
 * Item: Golden Hoe
-* Use: The firewand will set all players in a radius of 6 on fire and will shoot a fireball.
+* Use: The fire wand will set all players in a radius of 4 (6 in v1.3) on fire and will shoot a fireball.
 
 ##### Ender Wand
 * Itemname: `wand_ender`
 * Item: Stone Hoe
-* Use: The enderwand will teleport you to a certain location withing a range of 40 meter.
+* Use: The ender wand will teleport you to a certain location withing a range of 40 metre.
 
 ##### Healing Wand
 * Itemname: `wand_healing`
 * Item: Wooden Hoe
-* Use: The healingwand will heal all players in your team by 4 hearts.
+* Use: The healing wand will heal all players in your team by 4 hearts.
 
 ##### Ice Wand
 * Itemname: `wand_ice`
 * Item: Diamond Hoe
-* Use: The icewand will freeze (slowness) all players within a radius of 10 for 7,5 second.
+* Use: The ice wand will freeze (slowness) all players within a radius of 8 blocks (10 in v1.3) for 5 seconds (7.5 in v1.3).
 
 ##### Wither Wand
 * Itemname: `wand_wither`
 * Item: Stone Axe
-* Use: The witherwand will shoot out a wither skull (is able to break crystals for points!) and will wither all players within a range of 5 blocks.
+* Use: The wither wand will shoot out a wither skull (is able to break crystals for points!) and will wither all players within a range of 4 blocks (5 in v1.3) for 5 seconds (7.5 in v1.3).
 
 ### Formatting Codes
 You can use the following formatting codes to spice up your names and lores:
