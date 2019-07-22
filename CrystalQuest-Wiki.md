@@ -31,7 +31,7 @@ My ultimate goal: Make as many people smile in the whole world, and I hope this 
 I also run a [YouTube channel](http://youtube.com/c/SugarCaney), so check it out if you are interested!
 
 ### All my work
-I did more than only creating CrystalQuest, check out my other projects I've been working on past couple of years:
+I did more than only creating CrystalQuest, check out my other projects I've been working on past couple of years. They are probably outdated.
 * [CrystalQuest](http://dev.bukkit.org/bukkit-plugins/crystalquest) // A fast-paced PvP minigame where all's about bling.
 * [DirtyArrows](http://dev.bukkit.org/bukkit-plugins/dirtyarrows) // Adds over 35 (new) bow-abilities. Get'm with ya Bastard!
 * [FoodBalance](http://dev.bukkit.org/bukkit-plugins/foodbalance/) // Force people to eat healthy (varied).
