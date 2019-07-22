@@ -7,6 +7,16 @@
 * `~` Tweak
 * `-` Removed Feature
 
+## Version 1.3.4
+* `!` Fixed /cq maxplayers setting the minimum amount of players instead of the maximum.
+
+## Version 1.3.3
+* `!` Fixed players being able to join areans when they have already joined one ([#5](https://github.com/SugarCaney/CrystalQuest/issues/5)).
+
+## Version 1.3.2
+* `i` Updated to support Minecraft 1.12.2.
+* `!` Fixed /cq setlobby not being registered
+
 ## Version 1.3.1
 * `i` Released on 2019-03-31.
 * `i` Updated to support Minecraft 1.12.2.
