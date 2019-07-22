@@ -42,7 +42,7 @@ To set up the place the teams gather before the game starts you use the `/cq tea
 #### Class signs
 After you have done that, you have to hang up some signs letting the players choose their class. Just make a sign and write down `[cq]` at the first line and the rest will happen automaticly. The sign can be made out of any kind of wood.
 
-#### Team spawns.
+#### Team spawns
 If you want to let every team have their own spawnpoint(s), you have to use `/cq teamspawn <arena> <team> [clear]` where team is the team colour (or team id in v1.3 and earlier) as mentioned before. If you add the keyword 'clear', the plugin will remove all spawns for that perticular team. Please keep in mind that if you want to choose for this set up, you do not have to set the player spawns. If you want to re-activate the playerspawns, you have to clear all teamspawns. Note that this step is optional.
 
 ### Step 4: Player Limits
@@ -51,14 +51,17 @@ Now it's time to set the minimum amount of players. When an arena hits the minim
 After you have done that, you have to set the maximum players. More players than the max can't join the arena anymore. Use: `/cq maxplayers <arena> <maxplayers>`.
 
 ### Step 5: Spawns
-To set the player-spawns (the locations Players can spawn upon when the game starts or after they died) use `/cq spawn <arena>`. The plugin will automaticly add the spawn to the list of spawns. You can clear all spawns using `/cq spawn <arena> clear`. Please note that when you chose for setting up teamspawns, you don't have to use this step. You can do it as a backup if you'd like. _v1.4 and later:_ if you want to remove the most recently added spawn, use `/cq spawn <arena> undo`.
+#### Player spawns
+To set the player spawns (the locations Players can spawn upon when the game starts or after they died) use `/cq spawn <arena>`. The plugin will automaticly add the spawn to the list of spawns. You can clear all spawns using `/cq spawn <arena> clear`. Please note that when you chose for setting up teamspawns, you don't have to use this step. You can do it as a backup if you'd like. _v1.4 and later:_ if you want to remove the most recently added spawn, use `/cq spawn <arena> undo`.
 
 If you'd rather want team-specific spawns, you use `/cq teamspawn <arena> <team> [clear]` to set the spawns. Once you have set up 1 team-spawn all normal spawns will be overwritten and people can only spawn on their team-spawns. To disable team-specific spawns, clear all the teamspawns using the 'clear'-keyword (see also Step 3).
 
-To set the crystal-spawns (the locations the Crystals can spawn upon during the game) use `/cq crystalspawn <arena>`. The plugin will automaticly add the crystal-spawn to the list of crystal-spawns. The Crystals will spawn a little lower than you set the location to so the bedrock part can be underground and not visible. You can clear all crystal-spawns using `/cq crystalspawn <arena> clear`. _v1.4 and later:_ if you want to remove the most recently added crystal spawn, use `/cq crystalspawn <arena> undo`.
+#### Crystal spawns
+To set the crystal spawns (the locations the Crystals can spawn upon during the game) use `/cq crystalspawn <arena>`. The plugin will automaticly add the crystal-spawn to the list of crystal-spawns. The Crystals will spawn a little lower than you set the location to so the bedrock part can be underground and not visible. You can clear all crystal-spawns using `/cq crystalspawn <arena> clear`. _v1.4 and later:_ if you want to remove the most recently added crystal spawn, use `/cq crystalspawn <arena> undo`.
 
 If you want a crystal to be team-specific (you can't break your own crystals), just place a block of wool underneath it corresponding to the team's colour. That's all.
 
+#### Item spawns
 To set the item-spawns (the locations Power-ups can spawn upon during the game) use `/cq itemspawn <arena>`. The plugin will automaticly add the item-spawn to the list of item-spawns. You can clear all item-spawns using `/cq itemspawn <arena> clear`. _v1.4 and later:_ if you want to remove the most recently added itemspawn, use `/cq itemspawn <arena> undo`. Tip: make sure to have plenty of item spots, because items make the game fun. 15 spawns for a smaller sized arena is decent.
 
 ### Step 6: Lobby Signs
