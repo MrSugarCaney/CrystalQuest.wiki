@@ -10,37 +10,43 @@ Arguments between `<` and `>` are obligatory, arguments between `[` and `]` are 
 All commands have tab completion.
 
 * `/cq` general message about the plugin.
-* `/cq help [setup]` shows an overview of all (arena-setup) commands.
+* `/cq help [setup]` shows an overview of all (arena setup) commands.
 * `/cq lobby` teleports you to the main lobby.
 * `/cq quit` or `/cq leave` leave the game (lobby, in-game or end-game) you're in.
-* `/cq enable <arenaname|arenaID>` enable the arena you want. (Staff+)
-* `/cq disable <arenaname|arenaID>` disables the arena you want. (Staff+)
-* `/cq forcestart <arenaname|arenaID>` forces the arena to start the countdown. (Staff+)
-* `/cq kick <playername>` kicks a player from the arena he/she is in. (Staff+)
-* `/cq reload` reloads the config.yml. This will also reset all arenas on the server. (Admin)
-* `/cq setlobby` sets the main lobby to your current location. (Admin)
-* `/cq createarena` creates a new arena. (Admin)
-* `/cq setname <arenaID|arenaname>` (re)names an arena. (Admin)
-* `/cq teamlobby <arenaname|arenaID> <teamID|teamname>`* sets the pre-game lobby of a certain team. (Admin)
-* `/cq setteams <arenaname|arenaID>` sets the amount of teams an arena is played with. (Admin)
-* `/cq minplayers <arenaname|arenaID>` sets the amount of players that is required to start a specific arena. (Admin)
-* `/cq maxplayers <arenaname|arenaID>` sets the maximum amount of players an arena can contain. (Admin)
-* `/cq spawn <arenaname|arenaID> [clear]` adds (or clears all) a playerspawn to the arena. (Admin)
-* `/cq crystalspawn <arenaname|arenaID> [clear]` adds (or clears all) a crystalspawn to the arena. (Admin)
-* `/cq itemspawn <arenaname|arenaID> [clear]` adds (or clears all) an itemspawn to the arena. (Admin)
-* `/cq check <arenaname|arenaID>` shows you all data about an arena. Handy if you want to know if you didn't forget anything. (Admin)
-* `/cq reset <arenaname|arenaID>` resets an arena. This will remove all players from the arena. (Admin)
-* `/cq wand` gives you the wand to select positions. (Admin)
-* `/cq pos <1|2>` sets position 1 or 2 to your current position. (Admin)
-* `/cq teamspawn <arena> <team> [clear]`* set your current location as a team-specific spawn. (Admin)
-* `/cq doublejump <arena>` toggles if double jumps are enabled in the arena.
-* `/cq hardreset` Can only be used in the console! This will wipe all data! (Console)
 * `/cq balance` Check your own balance.
 * `/cq balance <player>` Check the current balance of a player.
-* `/cq money <give|set> <player> <amount>` Give a player a certain amount of money or set the balance. (Admin)
-* `/cq spectate <arena>` Set you in spectate-mode for an arena.
-* `/cq class` Let players with the `crystalquest.changeclass` permission change their class in-game.
+* `/cq shop` Opens the shop.
 * `/cq join <arena>` Join the given areana. (`crystalquest.join` perm required)
+* `/cq class` Let players with the `crystalquest.changeclass` permission change their class in-game.
+* `/cq tp <arena>` Teleports you to the given arena. (Staff+) _Since v1.4_
+* `/cq enable <arena>` enable the arena you want. (Staff+)
+* `/cq disable <arena>` disables the arena you want. (Staff+)
+* `/cq forcestart [arena]` forces the arena to start the countdown. (Staff+) _Arena required in v1.3 and earlier_
+* `/cq kick <playername>` kicks a player from the arena they are in. (Staff+)
+* `/cq money <give|set> <player> <amount>` Give a player a certain amount of money or set the balance. (Admin)
+* `/cq item <item-key> [player]` Gives yourself or another player a certain item. (Admin) _Since v1.4_
+* `/cq reload` reloads the config.yml. This will also reset all arenas on the server. (Admin)
+* `/cq hardreset` Can only be used in the console! This will wipe all data! (Console)
+* `/cq spectate <arena>` Set you in spectate-mode for an arena.
+
+#### Setup commands
+* `/cq setlobby` sets the main lobby to your current location. (Admin)
+* `/cq createarena [name]` creates a new arena with optionally a default name. (Admin)
+* `/cq setname <arena> <name>` (re)names an arena. (Admin)
+* `/cq teamlobby <arena> <team>`* sets the pre-game lobby of a certain team. (Admin)
+* `/cq setteams <arena> [teams..]` sets the teams playing in the arena. (Admin) _See setup page for v1.3 info_
+* `/cq minplayers <arena>` sets the amount of players that is required to start a specific arena. (Admin)
+* `/cq maxplayers <arena>` sets the maximum amount of players an arena can contain. (Admin)
+* `/cq spawn <arena> [clear|undo]` adds (or clears all/removes last) a playerspawn to the arena. (Admin)
+* `/cq teamspawn <arena> <team> [clear]`* set your current location as a team-specific spawn. (Admin)
+* `/cq crystalspawn <arena> [clear]` adds (or clears all/removes last) a crystal spawn to the arena. (Admin)
+* `/cq itemspawn <arena> [clear]` adds (or clears all/removes last) an item spawn to the arena. (Admin)
+* `/cq doublejump <arena>` toggles if double jumps are enabled in the arena.
+* `/cq check <arena>` shows you all data about an arena. Handy if you want to know if you didn't forget anything. (Admin)
+* `/cq reset <arena>` resets an arena. This will remove all players from the arena. (Admin)
+* `/cq wand` gives you the wand to select positions. (Admin)
+* `/cq protect <arena> [remove]` Adds or remove the protection to/from an arena. (Admin)
+* `/cq pos <1|2>` sets position 1 or 2 to your current position. (Admin)
 
 \* For the team-ID you can use either the ID (1, 2, 3, 4, 5, 6, 7 or 8) or the Team-name
 ("green", "orange", "yellow", "red", "blue", "magenta", "white" or "black"). The team names are also available in the tab complete feature.
