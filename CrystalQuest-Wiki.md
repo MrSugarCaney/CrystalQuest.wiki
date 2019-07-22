@@ -19,7 +19,7 @@ Welcome to the CrystalQuest Wiki. Here you will find all information needed to s
 ### Latest versions:
 * **`MC 1.14.3`** [(Unofficial) Development Build 49](https://github.com/SugarCaney/CrystalQuest/releases/tag/v1.4-dev49)
 * **`MC 1.13`** [(Unofficial) Development Build 46](https://github.com/SugarCaney/CrystalQuest/releases/tag/v1.4-dev46)
-* **`MC 1.12`** [Version 1.3.3](https://github.com/SugarCaney/CrystalQuest-1.12.2/releases/tag/v1.3.3)
+* **`MC 1.12`** [Version 1.3.4](https://github.com/SugarCaney/CrystalQuest-1.12.2/releases/tag/v1.3.4)
 * **`MC 1.11`** [Version 1.3](https://dev.bukkit.org/projects/crystalquest/files/2405738)
 
 ### Help testing (Dev-Builds)
