@@ -5,7 +5,7 @@
 ***
 The CrystalQuest-matches contain different kinds of Power-ups to boost up the Gameplay. Items wil randomly spawn at the given points at a configurable rate (see Configuration-page). Down below you'll find an overview of the official items in the Game. More Items can be added using the CrystalQuestAPI.
 
-The technical name for the items that is used in the config.yml and used for giving items using `/cq item` is placed after the item name in the overview.
+The technical name for the items that is used in the config.yml and used for giving items using `/cq item` is placed after the item name in the overview. _Since v1.4_
 
 ## Table of contents
 * [Anvil](https://github.com/SugarCaney/CrystalQuest/wiki/Items#anvil-anvil)
@@ -243,20 +243,20 @@ Launches all living entities away from the users. The farther away the entity is
 * Duration: 7 seconds
 * Default rarity: 1
 
-Gives a short sugar rush for 7 seconds giving the player a Speed VI and Jump Boost IV effect.
+Gives a short sugar rush for 7 seconds giving the player a Speed VI and Jump Boost IV effect. _Since v1.4_
 
 ### Smart-Bomb `smart-bomb`
 * Icon: Clay ball
 * Name-colour: Light Grey and Red
 * Default rarity: 1
 
-Summons a bomb (silverfish) that will track the closes player of another team. The bomb has a Speed III effect and will explode with power 4 on impact. This item is unaffected by explosive shop upgrades.
+Summons a bomb (silverfish) that will track the closes player of another team. The bomb has a Speed III effect and will explode with power 4 on impact. This item is unaffected by explosive shop upgrades. _Since v1.4_
 
 ### Totem of Undying `totem-of-undying`
 * Icon: Totem of Undying
 * Name-colour: Yellow and Gold
 * Default rarity: 4
 
-Behaves like a vanilla Totem of Undying. Will automatically be equipped to your offhand, overwriting any item in your offhand.
+Behaves like a vanilla Totem of Undying. Will automatically be equipped to your offhand, overwriting any item in your offhand. _Since v1.4_
 
 ***
