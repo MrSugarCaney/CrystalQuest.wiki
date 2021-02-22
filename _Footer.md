@@ -1,1 +1,1 @@
-2013-2019 // CrystalQuest Bukkit Plugin // Such Sweetness. Much Wow. Just Caney.
+2013-2021 // CrystalQuest Bukkit Plugin
