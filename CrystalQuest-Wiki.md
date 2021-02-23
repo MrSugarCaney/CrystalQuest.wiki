@@ -7,7 +7,7 @@ How to contact me/ask for support:
 - GitHub: [Issues page](https://github.com/SugarCaney/CrystalQuest/issues)
 - Email: [sugarcaneydearie@gmail.com](mailto:sugarcaneydearie@gmail.com)
 - Twitter: [@CaneyDearie](https://twitter.com/CaneyDearie)
-- Discord: [SugarCaney server](https://discord.gg/0in4cfBu7fXFjOon) or [ExisteceSMP server](https://discordapp.com/invite/0149hOv271sOMiFJq)
+- Discord: [SugarCaney server](https://discord.gg/0in4cfBu7fXFjOon) or [ExistenceSMP server](https://discordapp.com/invite/0149hOv271sOMiFJq)
 
 ### Table of Contents
 * [The Game](https://github.com/SugarCaney/CrystalQuest/wiki/The-Game)
