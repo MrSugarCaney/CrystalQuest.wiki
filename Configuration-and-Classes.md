@@ -36,23 +36,23 @@ You can edit the `config.yml` with your favourite text editor. I recommend using
 
 ### Arena
 * `countdown` (integer) The time you have to wait before the game starts in seconds. Default `30`.
-* `game-length` (integer) The time a game will last in seconds. Default `600`.
+* `game-length` (integer) The time a game will last in seconds. Default `450`.
 * `after-count` (integer) The time in seconds the game will wait before resetting the arena after the game has ended. Default `15`.
-* `crystal-spawn-chance` (integer) A crystal will approximately spawn on a spawnpoint every X seconds. Default: `18`.
-* `item-spawn-chance` (integer) An item will approximately spawn on a spawnpoint every X seconds. Default `120`.
-* `team-colour-prefix` (boolean) Enable/Disable the use of coloured chat messages in-game (team-colour). Default `true`.
+* `crystal-spawn-chance` (integer) A crystal will approximately spawn on a spawnpoint every N seconds. Default: `20`.
+* `item-spawn-chance` (integer) An item will approximately spawn on a spawnpoint every N seconds. Default `100`.
+* `team-colour-prefix` (boolean) Enable/Disable the use of coloured chat messages in-game (team colour). Default `true`.
 * `force-even-teams` (boolean) If true, the game forces players to make even teams. Default `true`.
 * `blood` (boolean) True if you want to enable blood. False if you want to disable blood. Default `true`.
-* `blood-material` (string) The material name of which the blood particles are from.
-* `chat-silence` (boolean) Whether the chat should be silenced or not (default false).
+* `blood-material` (string) The material name of which the blood particles are from. Default `redstone_block`.
+* `chat-silence` (boolean) Whether the chat should be silenced or not. Default `false`.
 * `banned-items` (string list) Exact names of items you don't want to have spawned. Default none.
 
 ### Wand
-* `regen-fire` (int) Time in seconds it takes to fully recharge a firewand.
-* `regen-teleport` (int) Time in seconds it takes to fully recharge an enderwand.
-* `regen-healing` (int) Time in seconds it takes to fully recharge a healingwand.
-* `regen-ice` (int) Time in seconds it takes to fully recharge an icewand.
-* `regen-wither` (int) Time in seconds it takes to fully recharge a witherwand.
+* `regen-fire` (integer) Time in seconds it takes to fully recharge a fire wand. Default `6`.
+* `regen-teleport` (integer) Time in seconds it takes to fully recharge an ender wand. Default `12`.
+* `regen-healing` (integer) Time in seconds it takes to fully recharge a healing wand. Default `12`.
+* `regen-ice` (integer) Time in seconds it takes to fully recharge an icew and. Default `12`.
+* `regen-wither` (integer) Time in seconds it takes to fully recharge a wither wand. `6`.
 
 ### Shop
 * `start-price` (int) The price the first upgrade costs. Default `250`.
