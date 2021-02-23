@@ -1,7 +1,7 @@
 ***
-**[<- Items](https://github.com/SugarCaney/CrystalQuest/wiki/Items) |
+**[← Items](https://github.com/SugarCaney/CrystalQuest/wiki/Items) |
 [Table of Contents](https://github.com/SugarCaney/CrystalQuest/wiki/CrystalQuest-Wiki) |
-[API ->](https://github.com/SugarCaney/CrystalQuest/wiki/API)**
+[API →](https://github.com/SugarCaney/CrystalQuest/wiki/API)**
 ***
 CrystalQuest does support language files. To install a language-file, select a file from the list down below and copy all the contents to the `lang.yml` file in your CrystalQuest-folder. Then just reload the server (or CQ using `/cq reload`) and your language file has been installed. If you just want to edit some messages, just edit them in the same file and reload your server.
 
