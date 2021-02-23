@@ -24,7 +24,7 @@ You can edit the `config.yml` with your favourite text editor. I recommend using
 * `show-admin` (boolean) Enables/Disables an update message that shows up by admins if there is one avaiable. Default `true`.
 
 ### MySQL
-Enabling this will allow the plugin to store the balance, bought classes and bought upgrades in a database. When the database is not used, the data.yml will be used to store this data. _Only available in CrystalQuest v1.4 and newer._
+`v1.4 and newer` Enabling this will allow the plugin to store the balance, bought classes and bought upgrades in a database. When the database is not used, the data.yml will be used to store this data. The required tables will be created on first boot.
 
 * `enabled` (boolean) Whether to use a MySQL database to store shop info. Default `false`.
 * `username` (string) The username of the account that has access to the database.
