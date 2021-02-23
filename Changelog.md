@@ -7,6 +7,76 @@
 * `~` Tweak
 * `-` Removed Feature
 
+## Version 1.4
+* `i` Updated to support Minecraft 1.13.2.
+* `i` This version is incompatible with 1.3 and lower. Re-setup required.
+* `+` Added MySQL support for economy.
+* `+` Added crop trampling protection.
+* `+` Added /cq setcount.
+* `+` Added /cq item.
+* `+` Added sound when points are gained by levels.
+* `+` Added Sugar item.
+* `+` Added Smart-Bomb item.
+* `+` Added Totem of Undying item.
+* `+` Added support for item rarities.
+* `+` Added more team colours.
+* `+` Added undo option for /cq spawn, /cq itemspawn, and /cq crystalspawn.
+* `+` Added more localisation options.
+* `+` Added Dutch language file.
+* `!` Fixed multiple poison darts not being named correctly.
+* `!` Removed error print when players leave in-game.
+* `!` Fixed /cq forcestart not being executable from the console.
+* `!` Fixed landmines being triggered after the game has ended.
+* `!` Fixed Totems of Undying not working with landmines.
+* `!` Fixed Totems of Undying not working with railguns.
+* `!` Fixed crash on enable when an area has no teams set.
+* `!` Fixed crash when spectating a full arena.
+* `!` Fixed /cq spectate not having autocomplete for the arena name.
+* `!` Fixed update check always being executed when an arbitrary player joins the server.
+* `!` Fixed /cq wand breaking blocks.
+* `!` Fixed crash when protecting an arena.
+* `!` Poison dart arrows can no longer be picked up.
+* `!` Silenced scoreboard crash when a player gets kicked during a game.
+* `!` Fixed curse lasting 20 times as long as intended.
+* `!` Fixed players not properly leaving the arena when they get kicked from the server.
+* `!` Fixed using-class message format issue after the class name.
+* `!` Fixed players being able to join multiple times.
+* `!` Fixed /cq maxplayers setting the minimum amount of players instead.
+* `!` Fixed typo in spectate menu title.
+* `!` Fixed localisation messing up the plugin.
+* `~` You can now specify which teams play in an arena.
+* `~` Made /cq tp also teleport to lobby or team spawns when no player spawns are available.
+* `~` Decreased the amount of XP spawned.
+* `~` Made /cq forcestart start the current arena when no argument is specified.
+* `~` Item attributes are now hidden in menus.
+* `~` Overhauled item parsing format.
+* `~` Errors occuring when parsing items get logged.
+* `~` Force Field item now launches entities lower, but further.
+* `~` Force Field item now only affects entities within 15 blocks range.
+* `~` Increased the length of the speed potion item to 20 seconds.
+* `~` Overhauled the default set of kits.
+* `~` Disabled offhand switching.
+* `~` Totems of Undying and shields will automatically be put in the offhand.
+* `~` Elytra and carved pumpkins will be equipped automatically.
+* `~` Allowed /cq createarena to take a default arena name as argument.
+* `~` A message is shown when /cq lobby is called without a set lobby.
+* `~` Made the corroding ability more potent.
+* `~` Updated the help menu.
+* `~` Joining an arena if you have already joined one is now illegal.
+* `~` Arenas get force reset when the last player leaves the arena.
+* `~` Made the CrystalQuest chat tag customisable.
+* `~` Increased potency of health potion item.
+* `~` Increased the amount of anvils spawned by the anvil item.
+* `~` Reduced the fire wand effect range to 4 blocks.
+* `~` Reduced the freeze wand effect range to 8 blocks.
+* `~` Reduced the freeze effect length of the freeze wand to 5 seconds.
+* `~` Reduced the wither wand effect range to 4 blocks.
+* `~` Reduced the wither and poison effects length of the wither wand to 5 seconds.
+* `~` Disabled firework damage.
+* `~` Updated wolf name list.
+* `~` Refactored some code.
+* `-` Removed metrics.
+
 ## Version 1.3.4
 * `!` Fixed /cq maxplayers setting the minimum amount of players instead of the maximum.
 
