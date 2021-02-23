@@ -1,7 +1,7 @@
 ***
-**[<- Language Files](https://github.com/SugarCaney/CrystalQuest/wiki/Language-Files) |
+**[← Language Files](https://github.com/SugarCaney/CrystalQuest/wiki/Language-Files) |
 [Table of Contents](https://github.com/SugarCaney/CrystalQuest/wiki/CrystalQuest-Wiki) |
-[Changelog ->](https://github.com/SugarCaney/CrystalQuest/wiki/Changelog)**
+[Changelog →](https://github.com/SugarCaney/CrystalQuest/wiki/Changelog)**
 ***
 To help you out hooking an (custom) other plugin into CrystalQuest, I made a little API to make it easier to communicate with the CrystalQuest-plugin. Before you start hacking into it, make sure you have the latest **CrystalQuest plugin in your build path and have `depend: [CrystalQuest]` set in your plugin.yml**. If you don't, nothing will work!
 
