@@ -5,8 +5,8 @@ Here you can find downloads for my developments builds. These builds are yet not
 
 Please note that when you have development builds running, the server will say that there is an update avaiable. This is only because you run a dev-build. So please check the main plage regularly to know if there is an official release available.
 
-* `#49` CrystalQuest Development Build 53 (MC 1.14.4, 1.15.2, 1.16.5) Download [Here](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.5-dev53/CrystalQuest.jar) _23-02-2021_
-* `#49` CrystalQuest Development Build 52 (MC 1.13.2) Download [Here](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.4-dev52/CrystalQuest.jar) _23-02-2021_
+* `#53` CrystalQuest Development Build 53 (MC 1.14.4, 1.15.2, 1.16.5) Download [Here](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.5-dev53/CrystalQuest.jar) _23-02-2021_
+* `#52` CrystalQuest Development Build 52 (MC 1.13.2) Download [Here](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.4-dev52/CrystalQuest.jar) _23-02-2021_
 * **<font color='green'>`#51` CrystalQuest Version 1.3.4 (MC 1.12) Release Download [Here](https://github.com/SugarCaney/CrystalQuest-1.12.2/releases/tag/v1.3.4) _22-07-2019_</font>**
 * **<font color='green'>`#50` CrystalQuest Version 1.3.3 (MC 1.12) Release Download [Here](https://github.com/SugarCaney/CrystalQuest-1.12.2/releases/tag/v1.3.3) _04-07-2019_</font>**
 * `#49` CrystalQuest Development Build 49 (MC 1.14.3) Download [Here](https://github.com/SugarCaney/CrystalQuest/releases/tag/v1.4-dev49) _04-07-2019_
