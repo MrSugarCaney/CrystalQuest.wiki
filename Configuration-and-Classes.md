@@ -35,30 +35,31 @@ You can edit the `config.yml` with your favourite text editor. I recommend using
 * **`table-prefix`** (string) What to prepend to each table name used by the plugin. Default `cq_`.
 
 ### Arena
-* `countdown` (integer) The time you have to wait before the game starts in seconds. Default `30`.
-* `game-length` (integer) The time a game will last in seconds. Default `450`.
-* `after-count` (integer) The time in seconds the game will wait before resetting the arena after the game has ended. Default `15`.
-* `crystal-spawn-chance` (integer) A crystal will approximately spawn on a spawnpoint every N seconds. Default: `20`.
-* `item-spawn-chance` (integer) An item will approximately spawn on a spawnpoint every N seconds. Default `100`.
-* `team-colour-prefix` (boolean) Enable/Disable the use of coloured chat messages in-game (team colour). Default `true`.
-* `force-even-teams` (boolean) If true, the game forces players to make even teams. Default `true`.
-* `blood` (boolean) True if you want to enable blood. False if you want to disable blood. Default `true`.
-* `blood-material` (string) The material name of which the blood particles are from. Default `redstone_block`.
-* `chat-silence` (boolean) Whether the chat should be silenced or not. Default `false`.
-* `banned-items` (string list) Exact names of items you don't want to have spawned. Default none.
+* **`countdown`** (integer) The time you have to wait before the game starts in seconds. Default `30`.
+* **`game-length`** (integer) The time a game will last in seconds. Default `450`.
+* **`after-count`** (integer) The time in seconds the game will wait before resetting the arena after the game has ended. Default `15`.
+* **`crystal-spawn-chance`** (integer) A crystal will approximately spawn on a spawnpoint every N seconds. Default: `20`.
+* **`item-spawn-chance`** (integer) An item will approximately spawn on a spawnpoint every N seconds. Default `100`.
+* **`team-colour-prefix`** (boolean) Enable/Disable the use of coloured chat messages in-game (team colour). Default `true`.
+* **`force-even-teams`** (boolean) If true, the game forces players to make even teams. Default `true`.
+* **`blood`** (boolean) True if you want to enable blood. False if you want to disable blood. Default `true`.
+* **`blood-material`** (string) The material name of which the blood particles are from. Default `redstone_block`.
+* **`chat-silence`** (boolean) Whether the chat should be silenced or not. Default `false`.
+* **`banned-items`** (string list) Exact names of items you don't want to have spawned. Default none.
 
 ### Wand
-* `regen-fire` (integer) Time in seconds it takes to fully recharge a fire wand. Default `6`.
-* `regen-teleport` (integer) Time in seconds it takes to fully recharge an ender wand. Default `12`.
-* `regen-healing` (integer) Time in seconds it takes to fully recharge a healing wand. Default `12`.
-* `regen-ice` (integer) Time in seconds it takes to fully recharge an icew and. Default `12`.
-* `regen-wither` (integer) Time in seconds it takes to fully recharge a wither wand. `6`.
+* **`regen-fire`** (integer) Time in seconds it takes to fully recharge a fire wand. Default `6`.
+* **`regen-teleport`** (integer) Time in seconds it takes to fully recharge an ender wand. Default `12`.
+* **`regen-healing`** (integer) Time in seconds it takes to fully recharge a healing wand. Default `12`.
+* **`regen-ice`** (integer) Time in seconds it takes to fully recharge an icew and. Default `12`.
+* **`regen-wither`** (integer) Time in seconds it takes to fully recharge a wither wand. `6`.
 
 ### Shop
-* `start-price` (int) The price the first upgrade costs. Default `250`.
-* `multiplier` (double) How much the price increases each level (exponential). Default `1.75`.
-* `crystal-multiplier` (int) Double, triple the crystals if you like. Suitable for special events. Default `1`.
-* `crystal-message` (string) The message that shows up when someone receives crystals. Leave blank if you do not want to have a message. %teamcoulor% = teamcolour. %amount% = received amount. Default `%teamcolour%+%amount% Crystal(s)`.
+* **`start-price`** (integer) The price of the first upgrade. Default `250`.
+* **`multiplier`** (double) How much the price increases each level (exponential). Default `1.75`.
+* **`crystal-multiplier`** (integer) Double, triple the crystals if you like. Suitable for special events. Default `1`.
+* **`crystal-message`** (string) The message that shows up when someone receives crystals.
+  Leave blank if you do not want to have a message. `%teamcolour%` = teamcolour. `%amount%` = received amount. Default `%teamcolour%+%amount% Crystal(s)`.
 
 ### Rarity
 Contains per item the rarity of that item. A lower number means that the item occurs more often, a higher number means the item occurs less often. All values have their inverses added up. The chance of an item spawning is the inverse rarity value of the item divided by the total amount. The values are mapped by their item ids. _Only available in CrystalQuest v1.4 and newer._
@@ -66,69 +67,74 @@ Contains per item the rarity of that item. A lower number means that the item oc
 Roughly: `1` is common, `2.5` is rare, `4` is extremely rare.
 
 Defaults:
-* `crystal-shard`: 1
-* `small-crystal`: 1.5
-* `shiny-crystal`: 2.5
-* `lightning-bolt`: 2.5
-* `glue`: 2.5
-* `landmine`: 1
-* `wolf`: 1
-* `creeper-egg`: 1
-* `hammer`: 1
-* `wither`: 2.5
-* `shield`: 1
-* `strength`: 1
-* `flower`: 1
-* `apple`: 1
-* `railgun`: 1.5
-* `blooper`: 2.5
-* `speed`: 1
-* `health`: 1
-* `grenade`: 1
-* `anvil`: 1
-* `tnt`: 1
-* `telepearl`: 1
-* `bunny`: 2
-* `bomb`: 1
-* `curse`: 2.5
-* `poison-dart`: 1
-* `force-field`: 1
-* `sugar`: 1
-* `smart-bomb`: 1
-* `totem-of-undying`: 4
+* **`crystal-shard`**: 1
+* **`small-crystal`**: 1.5
+* **`shiny-crystal`**: 2.5
+* **`lightning-bolt`**: 2.5
+* **`glue`**: 2.5
+* **`landmine`**: 1
+* **`wolf`**: 1
+* **`creeper-egg`**: 1
+* **`hammer`**: 1
+* **`wither`**: 2.5
+* **`shield`**: 1
+* **`strength`**: 1
+* **`flower`**: 1
+* **`apple`**: 1
+* **`railgun`**: 1.5
+* **`blooper`**: 2.5
+* **`speed`**: 1
+* **`health`**: 1
+* **`grenade`**: 1
+* **`anvil`**: 1
+* **`tnt`**: 1
+* **`telepearl`**: 1
+* **`bunny`**: 2
+* **`bomb`**: 1
+* **`curse`**: 2.5
+* **`poison-dart`**: 1
+* **`force-field`**: 1
+* **`sugar`**: 1
+* **`smart-bomb`**: 1
+* **`totem-of-undying`**: 4
 
 ### Kit
 To make a new kit, you have to make a new section under the `kit` node. The section's name will be called 'technical name' on this wiki. It will be used to define the permissions. Under the technical name's section you can define several properties of the kit.
-* `name` (string) The name that'll show up in the class-menu.Make sure to put single quoutes around the String if you use colours.
-* `icon` (string) The name of the item (see the item-handling section down below).
-* `lore` (string) Extra text that will show up. You can use colour codes. Use `%nl%` to go to a new line.
-* `ability` (string list) See the section below.
-* `price` (int) The amount of crystals this class costs in the shop. Remove this or set it to -1 to not make the class buyable. If you make a class buyable, **do not give them the permission for the class** or the shop-perm will be overwritten.
-* `arenas` (string list) _Optional, remove when not wanted_ A list of all arenas (names) the class will be avaiable in. If you delete this node, the class will be avaiable in all arenas. If you want to exclude a class from an arena you use the `-` prefix (e.g. `-Park`).
-* `items` (string list) A list of all items of the class. Armour will be auto-equipped. (see the item-handling section down below)
+* **`name`** (string) The name that'll show up in the class-menu.Make sure to put single quoutes around the String if you use colours.
+* **`icon`** (string) The item-icon for the kit (see the item-handling section down below).
+* **`lore`** (string) Extra text that will show up. You can use colour codes. Use `%nl%` to add a new line.
+* **`ability`** (string list) See the section below.
+* **`price`** (integer) The amount of crystals this class costs in the shop.
+  Remove this or set it to -1 to not make the class buyable.
+  If you make a class buyable, **do not give them the permission for the class** or the shop-perm will be overwritten.
+* **`arenas`** (string list) _Optional, remove when not wanted_ A list of all arenas (names) the class will be avaiable in.
+  If you delete this node, the class will be avaiable in all arenas.
+  If you want to exclude a class from an arena you use the `-` prefix (e.g. `-Park`).
+* **`items`** (string list) A list of all items the player receives when choosing this kit.
+  Armour will be auto-equipped (see the item-handling section down below).
 
 ### Abilities
 You can give certain classes certain abilities. To give a class abilities, make a string list under the keyword `ability`. Every ability listed in that list will be given to a player when they choose the class. The possible keywords are:
 
-* `doublejump_boost` Let the player have a slightly higher double jump.
-* `agility` Gives the player a permanent Speed I effect.
-* `super_speed` Gives the player a permanent Speed II effect.
-* `strength` Gives the player a permanent Strength I effect.
-* `poison` Poisons hit targets for a few seconds.
-* `explosive_arrows` All fired arrows will create a small explosion when they hit.
-* `resistance` Gives the player a permanent Resistance I effect.
-* `jump_boost` Gives the player a permanent Jump Boost II effect.
-* `health_boost` Gives the player 2 more hearts.
-* `last_revenge` When a player dies, a random team will be hit by lightning.
-* `less_death_crystals` Lowers the amount of crystals a player drops when they die.
-* `return_arrow` When a player hit a target, they will get his arrow back.
-* `drain` Each hit will give the player +0.5 heart.
-* `slowness` Gives the player a permanent Slowness I effect.
-* `weakness` Gives the player a permanent Weakness I effect.
-* `water_healing` Lets the player heal when they are in the water.
-* `corroding` Damagess the player when they are in the water.
-* `magical_aura` Makes wands regenerate 2 times faster.
-* `power_loss` Makes wands regenerate 2 times slower.
+* **`doublejump_boost`** Let the player have a slightly higher double jump.
+* **`agility`** Gives the player a permanent Speed I effect.
+* **`super_speed`** Gives the player a permanent Speed II effect.
+* **`strength`** Gives the player a permanent Strength I effect.
+* **`poison`** Poisons hit targets for a few seconds.
+* **`explosive_arrows`** All fired arrows will create a small explosion when they hit.
+* **`resistance`** Gives the player a permanent Resistance I effect.
+* **`jump_boost`** Gives the player a permanent Jump Boost II effect.
+* **`health_boost`** Gives the player 2 more hearts.
+* **`last_revenge`** When a player dies, a random team will be hit by lightning.
+* **`less_death_crystals`** Lowers the amount of crystals a player drops when they die.
+* **`return_arrow`** When a player hit a target, they will get his arrow back.
+* **`drain`** Each hit will give the player +0.5 heart.
+* **`slowness`** Gives the player a permanent Slowness I effect.
+* **`weakness`** Gives the player a permanent Weakness I effect.
+* **`water_healing`** Lets the player heal when they are in the water.
+* **`corroding`** Damagess the player when they are in the water.
+* **`magical_aura`** Makes wands regenerate 2 times faster.
+* **`power_loss`** Makes wands regenerate 2 times slower.
 
 Abilities are not required.
 
