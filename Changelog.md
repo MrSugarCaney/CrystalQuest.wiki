@@ -1,5 +1,5 @@
 ***
-**[<- API](https://github.com/SugarCaney/CrystalQuest/wiki/API) | [Table of Contents](https://github.com/SugarCaney/CrystalQuest/wiki/CrystalQuest-Wiki) | [Maps ->](https://github.com/SugarCaney/CrystalQuest/wiki/Maps)**
+**[← API](https://github.com/SugarCaney/CrystalQuest/wiki/API) | [Table of Contents](https://github.com/SugarCaney/CrystalQuest/wiki/CrystalQuest-Wiki) | [Maps →](https://github.com/SugarCaney/CrystalQuest/wiki/Maps)**
 ***
 * `i` Version info
 * `+` New Feature
