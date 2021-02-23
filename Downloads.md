@@ -4,7 +4,7 @@
 
 ## Quick Links
 
-I'm using Minecraft version: [`1.16.5`](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.5-dev53/CrystalQuest.jar), [1.15.2](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.5-dev53/CrystalQuest.jar), [1.14.4](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.5-dev53/CrystalQuest.jar), [1.13.2](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.4-dev52/CrystalQuest.jar), [1.12](https://github.com/SugarCaney/CrystalQuest-1.12.2/releases/tag/v1.3.4), [1.11](https://dev.bukkit.org/projects/crystalquest/files/2405738/download), [1.8.1](http://dev.bukkit.org/media/files/875/188/CrystalQuest.jar).
+I'm using Minecraft version: [`1.16.5`](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.5-dev53/CrystalQuest.jar), [`1.15.2`](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.5-dev53/CrystalQuest.jar), [`1.14.4`](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.5-dev53/CrystalQuest.jar), [`1.13.2`](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.4-dev52/CrystalQuest.jar), [`1.12`](https://github.com/SugarCaney/CrystalQuest-1.12.2/releases/tag/v1.3.4), [`1.11`](https://dev.bukkit.org/projects/crystalquest/files/2405738/download), [`1.8.1`](http://dev.bukkit.org/media/files/875/188/CrystalQuest.jar).
 
 ## Development Builds
 
