@@ -1,7 +1,7 @@
 ***
-**[<- Commands and Permissions](https://github.com/SugarCaney/CrystalQuest/wiki/Commands-and-Permissions) |
+**[← Commands and Permissions](https://github.com/SugarCaney/CrystalQuest/wiki/Commands-and-Permissions) |
 [Table of Contents](https://github.com/SugarCaney/CrystalQuest/wiki/CrystalQuest-Wiki) |
-[Language Files ->](https://github.com/SugarCaney/CrystalQuest/wiki/Language-Files)**
+[Language Files →](https://github.com/SugarCaney/CrystalQuest/wiki/Language-Files)**
 ***
 The CrystalQuest-matches contain different kinds of Power-ups to boost up the Gameplay. Items wil randomly spawn at the given points at a configurable rate (see Configuration-page). Down below you'll find an overview of the official items in the Game. More Items can be added using the CrystalQuestAPI.
 
