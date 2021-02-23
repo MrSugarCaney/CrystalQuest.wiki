@@ -7,6 +7,9 @@
 * `~` Tweak
 * `-` Removed Feature
 
+## Version 1.5
+* `i` Updated to support Minecraft 1.14.4, 1.15.2, and 1.16.5.
+
 ## Version 1.4
 * `i` Updated to support Minecraft 1.13.2.
 * `i` This version is incompatible with 1.3 and lower. Re-setup required.
