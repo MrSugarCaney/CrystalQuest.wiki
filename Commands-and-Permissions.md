@@ -1,7 +1,7 @@
 ***
-**[<- Creating Arenas](https://github.com/SugarCaney/CrystalQuest/wiki/Creating-Arenas) |
+**[← Creating Arenas](https://github.com/SugarCaney/CrystalQuest/wiki/Creating-Arenas) |
 [Table of Contents](https://github.com/SugarCaney/CrystalQuest/wiki/CrystalQuest-Wiki) |
-[Items ->](https://github.com/SugarCaney/CrystalQuest/wiki/Items)**
+[Items →](https://github.com/SugarCaney/CrystalQuest/wiki/Items)**
 ***
 Down here you will find a list containing all permissions and all commands of the CrystalQuest plugin. The commands all are subcommands of the `/cq` command.
 Arguments between `<` and `>` are obligatory, arguments between `[` and `]` are optional.
