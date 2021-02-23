@@ -20,8 +20,8 @@ You can edit the `config.yml` with your favourite text editor. I recommend using
 * [Example Config](https://github.com/SugarCaney/CrystalQuest/wiki/Configuration-and-Classes#example-config)
 
 ### Updates
-* `check-for-update` (boolean) Enables/Disables checking for updates. Default `true`.
-* `show-admin` (boolean) Enables/Disables an update message that shows up by admins if there is one avaiable. Default `true`.
+* `*check-for-updates*` (boolean) Enables/Disables checking for updates. Default `true`.
+* `*show-admin*` (boolean) Enables/Disables an update message that shows up by admins if there is one avaiable. Default `true`.
 
 ### MySQL
 `v1.4+` Enabling this will allow the plugin to store the balance, bought classes and bought upgrades in a database. When the database is not used, the data.yml will be used to store this data. The required tables will be created on first boot.
