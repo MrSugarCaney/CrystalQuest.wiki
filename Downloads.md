@@ -4,7 +4,7 @@
 
 ## Quick Links
 
-I'm using Minecraft version: [`1.16.5`](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.5-dev53/CrystalQuest.jar), [`1.15.2`](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.5-dev53/CrystalQuest.jar), [`1.14.4`](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.5-dev53/CrystalQuest.jar), [`1.13.2`](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.4-dev52/CrystalQuest.jar), [`1.12`](https://github.com/SugarCaney/CrystalQuest-1.12.2/releases/download/v1.3.4/CrystalQuest.jar), [`1.11`](https://dev.bukkit.org/projects/crystalquest/files/2405738/download), [`1.8.1`](http://dev.bukkit.org/media/files/875/188/CrystalQuest.jar).
+I'm using Minecraft version: [`1.16.5`](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.5-dev53/CrystalQuest.jar), [`1.15.2`](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.5-dev53/CrystalQuest.jar), [`1.14.4`](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.5-dev53/CrystalQuest.jar), [`1.13.2`](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.4-dev52/CrystalQuest.jar), [`1.12`](https://github.com/SugarCaney/CrystalQuest-1.12.2/releases/download/v1.3.4/CrystalQuest.jar), [`1.11`](https://dev.bukkit.org/projects/crystalquest/files/2405738/download), [`1.8.1`](https://dev.bukkit.org/projects/crystalquest/files/875188/download).
 
 ## Development Builds
 
@@ -21,7 +21,7 @@ Please note that when you have development builds running, the server will say t
 * ~~<font color='green'>`#47` CrystalQuest Version 1.3.1 (MC 1.12) Release Download [Here](https://dev.bukkit.org/projects/crystalquest/files/2693701) _31-03-2019_</font>~~
 * `#46` CrystalQuest Development Build 46 (MC 1.13) Download [Here](https://github.com/SugarCaney/CrystalQuest/releases/tag/v1.4-dev46) _31-03-2019_
 * **<font color='green'>`#45` CrystalQuest Version 1.3 (MC 1.11) Release Download [Here](https://dev.bukkit.org/projects/crystalquest/files/2405738/download) _11-04-2017_</font>**
-* **`#44` CrystalQuest Version 1.2 (MC 1.8.1) Release Download [Here](http://dev.bukkit.org/media/files/875/188/CrystalQuest.jar) _19-04-2015_**
+* **`#44` CrystalQuest Version 1.2 (MC 1.8.1) Release Download [Here](https://dev.bukkit.org/projects/crystalquest/files/875188/download) _19-04-2015_**
 * **`#43` CrystalQuest Version 1.1 (MC 1.8.1) Release Download [Here](http://dev.bukkit.org/media/files/874/353/CrystalQuest.jar) _13-04-2015_**
 * **`#42` CrystalQuest Version 1.0 (MC 1.8.1) Release Download [Here](http://dev.bukkit.org/media/files/873/843/CrystalQuest.jar) _09-04-2015_**
 * `#41` CrystalQuest Development Build 41 Download [Here](http://www.mediafire.com/download/7hbycccbqgoslfr/CrystalQuest_[dev41].jar) _12-08-2014_
