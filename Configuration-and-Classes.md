@@ -181,12 +181,12 @@ Please mind that armour will be equipped automatically.
 
 #### Team Armour
 To get leather armour dyed in the colour of the player's team you use the following item names:
-`team_helmet`, `team_chestplate`, `team_leggings` or `team_boots`.
+**`team_helmet`**, **`team_chestplate`**, **`team_leggings`** or **`team_boots`**.
 For example if a player is in team red (id 4) and chose a kit where `team_chestplate` is mentioned, they will get a red leather chestplate.
 Of course you can also add enchantments to the team armour.
 
 #### Custom item names
-If you want to give an item a custom display name (colour supported), you suffix the itemname by `;Display Name Text`.
+If you want to give an item a custom display name (colour supported), you suffix the itemname by **`;Display Name Text`**.
 A bone called "club" will be gained by using
 `bone;&6Club,1,[e sharpness;2]` in version 1.4 and later, or `bone;&6Club,1,0,sharpness,2,knockback,3` in earlier versions.
 
