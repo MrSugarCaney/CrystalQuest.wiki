@@ -1,9 +1,12 @@
 ***
-**[<- Configuration and Classes](https://github.com/SugarCaney/CrystalQuest/wiki/Configuration-and-Classes) |
+**[← Configuration and Classes](https://github.com/SugarCaney/CrystalQuest/wiki/Configuration-and-Classes) |
 [Table of Contents](https://github.com/SugarCaney/CrystalQuest/wiki/CrystalQuest-Wiki) |
-[Commands and Permissions ->](https://github.com/SugarCaney/CrystalQuest/wiki/Commands-and-Permissions)**
+[Commands and Permissions →](https://github.com/SugarCaney/CrystalQuest/wiki/Commands-and-Permissions)**
 ***
-The CrystalQuest-game is played in an arena and can be played in multiple arenas at the same time. This page will teach you how to set up the arena properly. Please mind that you DO NOT FORGET protecting the arena with the CQ-protection. Some game-mechanics need this protection.
+The CrystalQuest-game is played in an arena and can be played in multiple arenas at the same time.
+This page will teach you how to set up the arena properly.
+Please mind that you **do not forget** to protect the arena with the CQ-protection.
+Some game-mechanics need this protection.
 
 ### Contents
 * [Step 1: Making the lobby and the arena](https://github.com/SugarCaney/CrystalQuest/wiki/Creating-Arenas#step-1-making-the-lobby-and-the-arena)
