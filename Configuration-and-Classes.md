@@ -16,7 +16,7 @@ You can edit the `config.yml` with your favourite text editor. I recommend using
 * [Kit](https://github.com/SugarCaney/CrystalQuest/wiki/Configuration-and-Classes#kit)
 * [Abilities](https://github.com/SugarCaney/CrystalQuest/wiki/Configuration-and-Classes#abilities)
 * [Item Handling](https://github.com/SugarCaney/CrystalQuest/wiki/Configuration-and-Classes#item-handling)
-* [Formatting Codes](https://github.com/SugarCaney/CrystalQuest/wiki/Configuration-and-Classes#formatting-codes)
+* [Formatting Codes](https://github.com/SugarCaney/CrystalQuest/wiki/Configuration-and-Classes#colour-formatting-codes)
 * [Example Config](https://github.com/SugarCaney/CrystalQuest/wiki/Configuration-and-Classes#example-config)
 
 ### Updates
@@ -62,7 +62,7 @@ You can edit the `config.yml` with your favourite text editor. I recommend using
   Leave blank if you do not want to have a message. `%teamcolour%` = teamcolour. `%amount%` = received amount. Default `%teamcolour%+%amount% Crystal(s)`.
 
 ### Rarity
-Contains per item the rarity of that item. A lower number means that the item occurs more often, a higher number means the item occurs less often. All values have their inverses added up. The chance of an item spawning is the inverse rarity value of the item divided by the total amount. The values are mapped by their item ids. _Only available in CrystalQuest v1.4 and newer._
+`v1.4+` Contains per item the rarity of that item. A lower number means that the item occurs more often, a higher number means the item occurs less often. All values have their inverses added up. The chance of an item spawning is the inverse rarity value of the item divided by the total amount. The values are mapped by their item ids.
 
 Roughly: `1` is common, `2.5` is rare, `4` is extremely rare.
 
@@ -126,8 +126,8 @@ You can give certain classes certain abilities. To give a class abilities, make 
 * **`jump_boost`** Gives the player a permanent Jump Boost II effect.
 * **`health_boost`** Gives the player 2 more hearts.
 * **`last_revenge`** When a player dies, a random team will be hit by lightning.
-* **`less_death_crystals`** Lowers the amount of crystals a player drops when they die.
-* **`return_arrow`** When a player hit a target, they will get his arrow back.
+* **`less_death_crystals`** Lowers the amount of crystals a player drops when they die (PS. this must be 'fewer' obviously but isn't for legacy reasons).
+* **`return_arrow`** When a player hit a target, they will get their arrow back.
 * **`drain`** Each hit will give the player +0.5 heart.
 * **`slowness`** Gives the player a permanent Slowness I effect.
 * **`weakness`** Gives the player a permanent Weakness I effect.
@@ -141,98 +141,112 @@ Abilities are not required.
 ### Item Handling
 
 #### Format v1.4 and later
-The item config format has been changed since v1.4. Are you using an earlier version (v1.3/MC 1.12)? Check the section below for the old format. When there are problems parsing, warning messages will be print to the console.
+`v1.4+` The item config format has been changed since v1.4.
+Are you using an earlier version (v1.3/MC 1.12)?
+Check the section below for the old format.
+When there are problems parsing, warning messages will be print to the console.
 
 The format is as following:
-* `<itemname>[;customname],[amount],[modifiers...]`
+* **`<itemname>[;customname],[amount],[modifiers...]`**
 
 With the following parameters:
-* `itemname` (required) The name of the item as you can find it in game, e.g. `redstone_block`. Legacy names (of older bukkit versions like MC 1.8) will, at least for now, still be parsed.
-* `customname` (optional) See [Custom item names](https://github.com/SugarCaney/CrystalQuest/wiki/Configuration-and-Classes#custom-item-names).
-* `amount` (optional) The amount of the item to give.
-* `modifiers` (optional) See below.
+* **`itemname`** (required) The name of the item as you can find it in game, e.g. `redstone_block`.
+  Legacy names (of older bukkit versions like MC 1.8) will, at least for now, still be parsed when there is no corresponding new name.
+* **`customname`** (optional) See [Custom item names](https://github.com/SugarCaney/CrystalQuest/wiki/Configuration-and-Classes#custom-item-names).
+* **`amount`** (optional) The amount of the item to give.
+* **`modifiers`** (optional) See below.
 
-All parameters except the item name are optional. Please note that when you want to add modifiers, you _have_ to add an amount, i.e. `shield,1,[d 317]` is valid while `shield,[d 317]` is not.
+All parameters except the item name are optional.
+Please note that when you want to add modifiers, you _have_ to add an amount, i.e. `shield,1,[d 317]` is valid while `shield,[d 317]` is not.
 
-##### Modifiers
-Modifiers contain extra meta data for the added items. There are currently 3 types: `e` for enchantments, `p` for potion effects, and `d` for durability. They have the following format: `[e|p|d data..]`.
+###### Modifiers
+Modifiers contain extra metadata for the added items. There are currently 3 types: `e` for enchantments, `p` for potion effects, and `d` for durability. They have the following format: `[e|p|d data..]`.
 
 * _Enchantments_ can be added by enumerating pairs of enchantment names and levels all separated by `;`. Examples: 
   * `team_boots,1,[e unbreaking;10]`
   * `bow,1,[e power;1;punch;1;infinity;1;sharpness;1]`.
-* _Potion effects_ can be added by joining the effect name, level number, and duration number (in ticks) similarly to enchantments. Example:
+* _Potion effects_ can be added by joining the effect name, level number, and duration number (in ticks, there are 20 ticks/second) similarly to enchantments. Example:
   * `potion,1,[p speed;1;600;jump_boost;4;600]`
 * _Durabilty_ can be changed by simply entering the _damage_ amount applied to the item. Example:
   * `shield,1,[d 317]` for a worn shield.
 
 #### Format v1.3 and earlier
-The plugin can handle different kinds of lengths of formats. `<itemname>` should be replaced with the itemname you want to have (a list can be found [here](https://github.com/SugarCaney/CrystalQuest/wiki/Item-Names)) and `<enchantment>` should be replaced with the actual enchantment-name without spaces and capitals.
-Please mind that armour will automaticly be equipped.
-* `<itemname>` This stands for 1 piece of the given item.
-* `<itemname>,<amount>` This stands for an X amount of items.
-* `<itemname>,<amount>,<datavalue>` This will add a data value to the item (f.e. 35,3,1 will give you 3 orange wool).
+`v1.3-` The plugin can handle different kinds of lengths of formats. `<itemname>` should be replaced with the itemname you want to have (a list can be found [here](https://github.com/SugarCaney/CrystalQuest/wiki/Item-Names)) and `<enchantment>` should be replaced with the actual enchantment-name without spaces and capitals.
+Please mind that armour will be equipped automatically.
+* `<itemname>` Give 1 piece of the item with the given name.
+* `<itemname>,<amount>` Gives N amount of items with the given name.
+* `<itemname>,<amount>,<datavalue>` This will add a data value to the item (e.g. `35,3,1` will give you 3 orange wool blocks).
 * `<itemname>,<amount>,<datavalue>,<enchantment>,<level>` This will add an enchantment to the item.
 * `<itemname>,<amount>,<datavalue>,<enchantment1>,<level1>,<enchantment2>,<level2> etc.` This will add multiple enchantments (up to 5) to the item.
 
 #### Team Armour
-To get Leather Armour dyed in the colour of the player's team you use the following item-names: `team_helmet`, `team_chestplate`, `team_leggings` and `team_boots`. For example if a player is in team Red (4) and chose a kit where `team_chestplate` is mentioned, he/she will get a Red Leather Chestplate. Of course you can also add enchantments to the team-armour. If you do, make sure you won't forget the amount and datavalue.
+To get leather armour dyed in the colour of the player's team you use the following item names:
+`team_helmet`, `team_chestplate`, `team_leggings` or `team_boots`.
+For example if a player is in team red (id 4) and chose a kit where `team_chestplate` is mentioned, they will get a red leather chestplate.
+Of course you can also add enchantments to the team armour.
 
 #### Custom item names
-If you want to give an item a custom display name (colour supported), you suffix the itemname by `;Display Name Text`. A bone called "club" will be gained by using `- bone;&6Club,1,[e sharpness;2]` in v1.4 or `- bone;&6Club,1,0,sharpness,2,knockback,3` in earlier versions.
+If you want to give an item a custom display name (colour supported), you suffix the itemname by `;Display Name Text`.
+A bone called "club" will be gained by using
+`bone;&6Club,1,[e sharpness;2]` in version 1.4 and later, or `bone;&6Club,1,0,sharpness,2,knockback,3` in earlier versions.
 
 #### Wands
-If you want to bring in some magic, you can use special wands to enlarge people's powers. All wands can be used by right-clicking and will recharge +/- every 12 seconds. To add a wand to a class simply use `wand_<wandtype>` as the itemname (do NOT give them a custom display name. This can be accessed using the lang.yml).
+If you want to bring in some magic, you can use special wands to enlarge people's powers.
+All wands can be used by right-clicking and will recharge +/- every 12 seconds (this is configurable, see above).
+To add a wand to a class simply use `wand_<wandtype>` as the itemname (do **not** give them a custom display name.
+This can be changed using the language file: lang.yml).
 
 ##### Fire Wand
-* Itemname: `wand_fire`
+* Itemname: **`wand_fire`**
 * Item: Golden Hoe
-* Use: The fire wand will set all players in a radius of 4 (6 in v1.3) on fire and will shoot a fireball.
+* Use: The fire wand will set all players in a radius of 4 (6 in `v1.3` and earlier) on fire and will shoot a fireball.
 
 ##### Ender Wand
-* Itemname: `wand_ender`
+* Itemname: **`wand_ender`**
 * Item: Stone Hoe
-* Use: The ender wand will teleport you to a certain location withing a range of 40 metre.
+* Use: The ender wand will teleport you to a certain location withing a range of 40 blocks.
 
 ##### Healing Wand
-* Itemname: `wand_healing`
+* Itemname: **`wand_healing`**
 * Item: Wooden Hoe
 * Use: The healing wand will heal all players in your team by 4 hearts.
 
 ##### Ice Wand
-* Itemname: `wand_ice`
+* Itemname: **`wand_ice`**
 * Item: Diamond Hoe
-* Use: The ice wand will freeze (slowness) all players within a radius of 8 blocks (10 in v1.3) for 5 seconds (7.5 in v1.3).
+* Use: The ice wand will freeze (slowness effect) all players within a radius of 8 blocks (10 in `v1.3` and earlier) for 5 seconds (7.5 in `v1.3` and earlier).
 
 ##### Wither Wand
-* Itemname: `wand_wither`
+* Itemname: **`wand_wither`**
 * Item: Stone Axe
-* Use: The wither wand will shoot out a wither skull (is able to break crystals for points!) and will wither all players within a range of 4 blocks (5 in v1.3) for 5 seconds (7.5 in v1.3).
+* Use: The wither wand will shoot out a wither skull and will wither all players within a range of
+  4 blocks (5 in `v1.3` and earlier) for 5 seconds (7.5 in `v1.3` and earlier).
 
-### Formatting Codes
+### Colour formatting codes
 You can use the following formatting codes to spice up your names and lores:
-* `&0` Black
-* `&1` Dark Blue
-* `&2` Dark Green
-* `&3` Dark Aqua
-* `&4` Dark Red
-* `&5` Dark Purple
-* `&6` Gold
-* `&7` Gray
-* `&8` Dark Gray
-* `&9` Blue
-* `&a` Green
-* `&b` Aqua
-* `&c` Red
-* `&d` Light Purple
-* `&e` Yellow
-* `&f` White
-* `&k` Magic
-* `&l` Bold
-* `&m` Strikethrough
-* `&n` Underline
-* `&o` Italic
-* `&r` Reset all formatting.
-* `%nl%` Newline, only used in lores.
+* **`&0`** Black
+* **`&1`** Dark Blue
+* **`&2`** Dark Green
+* **`&3`** Dark Aqua
+* **`&4`** Dark Red
+* **`&5`** Dark Purple
+* **`&6`** Gold
+* **`&7`** Gray
+* **`&8`** Dark Gray
+* **`&9`** Blue
+* **`&a`** Green
+* **`&b`** Aqua
+* **`&c`** Red
+* **`&d`** Light Purple
+* **`&e`** Yellow
+* **`&f`** White
+* **`&k`** Magic
+* **`&l`** Bold
+* **`&m`** Strikethrough
+* **`&n`** Underline
+* **`&o`** Italic
+* **`&r`** Reset all formatting.
+* **`%nl%`** Newline, only used in lores.
 
 ### Example Config
 You can find an example config (default) [here](https://github.com/SugarCaney/CrystalQuest/blob/master/config.yml).
