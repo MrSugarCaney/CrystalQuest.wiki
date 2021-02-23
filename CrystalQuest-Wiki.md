@@ -23,10 +23,11 @@ How to contact me/ask for support:
 * [Downloads](https://github.com/SugarCaney/CrystalQuest/wiki/Downloads)
 
 ### Latest versions:
-* **`MC 1.14.3`** [(Unofficial) Development Build 49](https://github.com/SugarCaney/CrystalQuest/releases/tag/v1.4-dev49)
-* **`MC 1.13`** [(Unofficial) Development Build 46](https://github.com/SugarCaney/CrystalQuest/releases/tag/v1.4-dev46)
-* **`MC 1.12`** [Version 1.3.4](https://github.com/SugarCaney/CrystalQuest-1.12.2/releases/tag/v1.3.4)
-* **`MC 1.11`** [Version 1.3](https://dev.bukkit.org/projects/crystalquest/files/2405738)
+* **`MC 1.14.3, 1.15.2, 1.16.5`** [(Unofficial) Development Build 53](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.5-dev53/CrystalQuest.jar)
+* **`MC 1.13`** [(Unofficial) Development Build 52](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.4-dev52/CrystalQuest.jar)
+* **`MC 1.12`** [Version 1.3.4](https://github.com/SugarCaney/CrystalQuest-1.12.2/releases/download/v1.3.4/CrystalQuest.jar)
+* **`MC 1.11`** [Version 1.3](https://dev.bukkit.org/projects/crystalquest/files/2405738/download)
+* **`MC 1.8.1`** [Version 1.2](https://dev.bukkit.org/projects/crystalquest/files/875188/download)
 
 ### Help testing (Dev-Builds)
 Do you want to help me testing my latest dev builds? Go to the downloadpage [here](https://github.com/SugarCaney/CrystalQuest/wiki/Downloads) then. You can see what changed just at the [Changelog](https://github.com/SugarCaney/CrystalQuest/wiki/Changelog)-page. There you have to look at the version with the "(Not out yet!)". Using these downloads require active bug reporting, sharing ideas and just giving my helpful feedback. Thank you!
