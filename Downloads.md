@@ -1,6 +1,13 @@
 ***
 **[Back to the CrystalQuest Wiki](https://github.com/SugarCaney/CrystalQuest/wiki/CrystalQuest-Wiki)**
 ***
+
+## Quick Links
+
+I'm using Minecraft version: [1.16.5](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.5-dev53/CrystalQuest.jar), [1.15.2](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.5-dev53/CrystalQuest.jar), [1.14.4](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.5-dev53/CrystalQuest.jar), [1.13.2](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.4-dev52/CrystalQuest.jar), [1.12](https://github.com/SugarCaney/CrystalQuest-1.12.2/releases/tag/v1.3.4), [1.11](https://dev.bukkit.org/projects/crystalquest/files/2405738/download), [1.8.1](http://dev.bukkit.org/media/files/875/188/CrystalQuest.jar)
+
+## Development Builds
+
 Here you can find downloads for my developments builds. These builds are yet not good enough for various reasons to push to the dev-page. **They probably contain bugs!** Please note that if you don't trust me in my downloads, you should not download these. But if you do, **please help me testing**. When downloading these builds, I kindly ask you to report any bugs via the [Issue Tracker](https://github.com/SugarCaney/CrystalQuest/issues).
 
 Please note that when you have development builds running, the server will say that there is an update avaiable. This is only because you run a dev-build. So please check the main plage regularly to know if there is an official release available.
