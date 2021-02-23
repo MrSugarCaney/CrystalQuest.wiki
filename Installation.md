@@ -1,7 +1,7 @@
 ***
-**[<- The Game](https://github.com/SugarCaney/CrystalQuest/wiki/The-Game) |
+**[← The Game](https://github.com/SugarCaney/CrystalQuest/wiki/The-Game) |
 [Table of Contents](https://github.com/SugarCaney/CrystalQuest/wiki/CrystalQuest-Wiki) |
-[Configuration and Classes ->](https://github.com/SugarCaney/CrystalQuest/wiki/Configuration-and-Classes)**
+[Configuration and Classes →](https://github.com/SugarCaney/CrystalQuest/wiki/Configuration-and-Classes)**
 ***
 
 1. [Download](https://github.com/SugarCaney/CrystalQuest/wiki/Downloads) the latest version for your Minecraft version of CrystalQuest. You should get a `.jar` file.
