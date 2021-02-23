@@ -7,7 +7,9 @@ Maps specially made for CrystalQuest are listed down below. You can use these ma
 
 Contains 16 different maps with differing quality (see image below). Also contains a data.yml with all set-up data, and a regions.yml for WorldGuard (required for the still water in Dolphin's Den).
 
-* **`MC 1.13.2`** Download [here](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.4-dev52/CrystalQuestTest-world-1.13.2.zip).
+* **`MC 1.13.2`** Download zip [here](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.4-dev52/CrystalQuestTest-world-1.13.2.zip).
+
+![](https://i.imgur.com/PrAXQrJ.png)
 
 ### Legacy maps
 
