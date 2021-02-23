@@ -26,13 +26,13 @@ You can edit the `config.yml` with your favourite text editor. I recommend using
 ### MySQL
 `v1.4+` Enabling this will allow the plugin to store the balance, bought classes and bought upgrades in a database. When the database is not used, the data.yml will be used to store this data. The required tables will be created on first boot.
 
-* `enabled` (boolean) Whether to use a MySQL database to store shop info. Default `false`.
-* `username` (string) The username of the account that has access to the database.
-* `password` (string) The password of the account that has access to the database.
-* `database` (string) The name of the database.
-* `host` (string) The hostname of the database without port number.
-* `port` (int) The port number of the database. Default `3306`.
-* `table-prefix` (string) What to prepend to each table name used by the plugin. Default `cq_`.
+* **`enabled`** (boolean) Whether to use a MySQL database to store shop info. Default `false`.
+* **`username`** (string) The username of the account that has access to the database.
+* **`password`** (string) The password of the account that has access to the database.
+* **`database`** (string) The name of the database.
+* **`host`** (string) The hostname of the database without port number.
+* **`port`** (integer) The port number of the database. Default `3306`.
+* **`table-prefix`** (string) What to prepend to each table name used by the plugin. Default `cq_`.
 
 ### Arena
 * `countdown` (integer) The time you have to wait before the game starts in seconds. Default `30`.
