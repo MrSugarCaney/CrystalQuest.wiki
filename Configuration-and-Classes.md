@@ -5,7 +5,7 @@
 ***
 After you have installed the CrystalQuest plugin, 2 files should be generated in your `plugins/CrystalQuest` folder.
 With the `data.yml` file **you should not mess**, unless you know exactly what you're doing. However, with the `config.yml` we **can** mess around.
-Open the `config.yml` with your favourite text editor and start hacking onto it! Make sure you only use spaces instead of tabs!
+You can edit the `config.yml` with your favourite text editor. I recommend using something like [Notepad++](https://notepad-plus-plus.org/downloads/) when on Windows. Make sure you only use _spaces_ instead of tabs. Tabs won't work.
 
 ### Contents
 * [Updates](https://github.com/SugarCaney/CrystalQuest/wiki/Configuration-and-Classes#updates)
