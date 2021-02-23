@@ -3,9 +3,11 @@
 ***
 Maps specially made for CrystalQuest are listed down below. You can use these maps freely for your worlds and let your players have some great time. Please remember that it would be great to give credit to the authors on the map if you use them on your server. All downloads are **not** supported by Bukkit and are on your own risk.
 
-### World downloads
+### Test world
 
-* Coming soon
+Contains 16 different maps with differing quality (see image below). Also contains a data.yml with all set-up data, and a regions.yml for WorldGuard (required for the still water in Dolphin's Den).
+
+* **`MC 1.13.2`** Download [here](https://github.com/SugarCaney/CrystalQuest/releases/download/v1.4-dev52/CrystalQuestTest-world-1.13.2.zip).
 
 ### Legacy maps
 
