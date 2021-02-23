@@ -1,7 +1,7 @@
 ***
-**[<- Installation](https://github.com/SugarCaney/CrystalQuest/wiki/Installation) |
+**[← Installation](https://github.com/SugarCaney/CrystalQuest/wiki/Installation) |
 [Table of Contents](https://github.com/SugarCaney/CrystalQuest/wiki/CrystalQuest-Wiki) |
-[Creating Arenas ->](https://github.com/SugarCaney/CrystalQuest/wiki/Creating-Arenas)**
+[Creating Arenas →](https://github.com/SugarCaney/CrystalQuest/wiki/Creating-Arenas)**
 ***
 After you have installed the CrystalQuest plugin, 2 files should be generated in your `plugins/CrystalQuest` folder.
 With the `data.yml` file **you should not mess**, unless you know exactly what you're doing. However, with the `config.yml` we **can** mess around.
